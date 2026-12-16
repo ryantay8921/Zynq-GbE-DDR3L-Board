@@ -16023,6 +16023,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C516175"
+			(at 62.23 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "350238ae-4768-4461-9ec3-2fab0add067c")
 		)
@@ -16616,6 +16627,17 @@
 			)
 		)
 		(property "LCSC Part" "C2655393"
+			(at 106.68 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2655393"
 			(at 106.68 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -17228,6 +17250,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2655393"
+			(at 113.03 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8ca95f4e-1f24-437f-955b-c4a394e00405")
 		)
@@ -17828,6 +17861,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2655393"
+			(at 100.33 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "49ee8a30-21a6-4265-8311-f7aa463241f0")
 		)
@@ -17933,6 +17977,17 @@
 			)
 		)
 		(property "LCSC Part" "C470426"
+			(at 93.98 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C470426"
 			(at 93.98 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -18630,6 +18685,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2655393"
+			(at 93.98 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e6bb72c-fa01-4a17-be7c-b292c73f9f06")
 		)
@@ -18870,6 +18936,17 @@
 			)
 		)
 		(property "LCSC Part" "C7519"
+			(at 101.6 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7519"
 			(at 101.6 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -21197,6 +21274,17 @@
 			)
 		)
 		(property "LCSC Part" "C178289"
+			(at 139.7 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C178289"
 			(at 139.7 158.75 0)
 			(hide yes)
 			(show_name no)

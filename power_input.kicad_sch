@@ -11713,6 +11713,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C178236"
+			(at 142.24 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "d559922f-d8e7-4ad2-83bd-59d57dfe6342")
 		)
@@ -14156,6 +14167,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C178236"
+			(at 45.72 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "8e82160d-aef3-43d8-b068-007d94ed79fa")
 		)
@@ -14585,6 +14607,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C36777"
+			(at 86.36 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b5edf7b1-7f1c-4ff1-953c-4c3972684e26")
 		)
@@ -14764,6 +14797,17 @@
 			)
 		)
 		(property "LCSC Part" "C167869"
+			(at 160.02 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C167869"
 			(at 160.02 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -15016,6 +15060,17 @@
 			)
 		)
 		(property "LCSC Part" "C516175"
+			(at 240.03 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C516175"
 			(at 240.03 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -15971,6 +16026,17 @@
 			)
 		)
 		(property "LCSC Part" "C178236"
+			(at 45.72 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C178236"
 			(at 45.72 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -16937,6 +17003,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C34771"
+			(at 245.618 84.074 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "07ffe6c0-c311-4a9b-84b7-296e2cd48e5b")
 		)
@@ -17351,6 +17428,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C167869"
+			(at 63.5 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "23d05c89-ab23-4f86-b42b-cede2bbb05d0")
 		)
@@ -17530,6 +17618,17 @@
 			)
 		)
 		(property "LCSC Part" "C167869"
+			(at 160.02 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C167869"
 			(at 160.02 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -22403,6 +22502,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C544744"
+			(at 246.38 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "6482b742-1d45-4b8b-98e5-081394c584cc")
 		)
@@ -23451,6 +23561,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C178236"
+			(at 142.24 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "8625a388-5d03-45cc-8b56-311e4280a18a")
 		)
@@ -23816,6 +23937,17 @@
 			)
 		)
 		(property "LCSC Part" "C167869"
+			(at 63.5 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C167869"
 			(at 63.5 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -24988,6 +25120,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C170322"
+			(at 182.88 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "29de6304-9dc0-4718-bf34-074c064931a6")
 		)
@@ -25794,6 +25937,17 @@
 			)
 		)
 		(property "LCSC Part" "C25764"
+			(at 182.88 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25764"
 			(at 182.88 97.79 0)
 			(hide yes)
 			(show_name no)

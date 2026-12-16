@@ -66,12 +66,20 @@ DDR_VREF (quiet reference) and +0V675 (VTT power) are separate nets, never conne
 ## 4. Open issues (fix before layout)
 
 - [ ] **Zynq units still have 5 references** (U3101/U3201/U3301/U3401/U3501). Set all to one ref (e.g. U301), then annotate with Regroup unchecked.
-- [ ] 26 easyeda2kicad parts store their number in `LCSC Part`, not `LCSC`. Copy to `LCSC` for the JLC checker (Edit Symbol Fields, or have Claude do it with KiCad closed).
+- [ ] U203 LS1205EVD33 has no LCSC number (buy from DigiKey, hand-place or consign).
+- [ ] New easyeda2kicad imports put their number in `LCSC Part`. Add an `LCSC` field when placing (or ask Claude to copy them).
 - [ ] easyeda2kicad footprint lib lives in Documents\Kicad\easyeda2kicad (not in git). Move used footprints into RT_Lib eventually.
 - [ ] Optional: delete C3148 (extra 100uF on VCCO_0, Bank 0 already has 47uF).
 - [ ] Confirm decisions: microSD on MIO10-15, USB OTG sheet.
 
-## 5. Fixed issues log (so they don't come back)
+## 5. Session log
+
+- 12/15: Committed baseline. Boot straps moved to 3.3V (MIO7 pull-down). JTAG header nets labeled JTAG_TCK/TDI/TDO/TMS. J201 shield pin S1 -> SH. easyeda2kicad footprint library registered.
+  FT2232H sheet wired and verified (U401 FT2232HL, U402 93LC56, X401 12 MHz, 33pF C1562). Created DESIGN_STATUS.md, tools/netcheck.py,
+  and the zynq-board-verify skill. Copied `LCSC Part` -> `LCSC` on 28 parts (power_input 14, uart_jtag 6, zynq_config 8); netlist confirmed identical before/after.
+  Decided: FT2232H on board (program over USB-C), USB OTG (USB3320C) planned after PS_MIO.
+
+## 6. Fixed issues log (so they don't come back)
 
 - 12/06 TVS D201 was reversed (cathode on GND). Fixed.
 - 12/06 1V0 buck missing 68k top resistor (lost during library swap ~11/22-26). Fixed.
@@ -88,7 +96,7 @@ DDR_VREF (quiet reference) and +0V675 (VTT power) are separate nets, never conne
 
  (tools/netcheck.py)
 
-## 6. How to verify (tools/netcheck.py)
+## 7. How to verify (tools/netcheck.py)
 
 `tools/netcheck.py` parses the .kicad_sch files directly and builds the netlist (pins, wires, labels, power symbols).
 Run from the project folder: `python tools/netcheck.py *.kicad_sch` -> writes tools/nets.json. Still run KiCad ERC; the script checks connectivity, not rules.
