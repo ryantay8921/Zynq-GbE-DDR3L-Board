@@ -1,0 +1,238 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "23f66c46-0924-4f1f-9611-7c697e330fed")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 118.11 60.96)
+		(size 36.83 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7288dd14-eed3-45eb-9f52-12b2b05ebdc2")
+		(property "Sheetname" "Zynq_config"
+			(at 118.11 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "zynq_config.kicad_sch"
+			(at 118.11 80.5946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2"
+					(page "32")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 118.11 91.44)
+		(size 36.83 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8a158c1a-738b-4ed4-8633-5f0450a97ca0")
+		(property "Sheetname" "Zynq_DDR3"
+			(at 118.11 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "zynq_ddr3.kicad_sch"
+			(at 118.11 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2"
+					(page "34")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 69.85 60.96)
+		(size 39.37 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a946e6a7-7227-45d9-8730-b71ce6dd0c82")
+		(property "Sheetname" "Zynq_power_decoupling"
+			(at 69.85 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "zynq_power_decoupling.kicad_sch"
+			(at 69.85 80.5946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2"
+					(page "31")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 69.85 91.44)
+		(size 38.1 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ef48782c-6682-42ea-95d2-913f5b3aea61")
+		(property "Sheetname" "Zynq_PS_MIO"
+			(at 69.85 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "zynq_ps_mio.kicad_sch"
+			(at 69.85 112.3446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2"
+					(page "33")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 71.12)
+		(size 55.88 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f38e3caf-5eb0-4d28-a5a4-080f141abeb7")
+		(property "Sheetname" "Zynq_PL"
+			(at 165.1 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "zynq_pl.kicad_sch"
+			(at 165.1 92.0246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2"
+					(page "35")
+				)
+			)
+		)
+	)
+)

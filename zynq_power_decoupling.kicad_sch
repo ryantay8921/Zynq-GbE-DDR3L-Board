@@ -1423,7 +1423,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U1"
+			(property "Reference" "U3101"
 				(at 33.02 82.55 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5806,7 +5806,7 @@
 					)
 				)
 				(rectangle
-					(start 29.21 59.69)
+					(start 29.21 66.04)
 					(end 46.99 30.48)
 					(stroke
 						(width 0)
@@ -5929,7 +5929,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 54.61 -38.1 180)
+					(at 49.53 59.69 180)
 					(length 2.54)
 					(name "VCCO_MIO0_500"
 						(effects
@@ -6073,7 +6073,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 54.61 -35.56 180)
+					(at 49.53 62.23 180)
 					(length 2.54)
 					(name "VCCO_MIO0_500"
 						(effects
@@ -9308,12 +9308,6 @@
 		(uuid "035b63d8-514f-4354-815f-14d1890df134")
 	)
 	(junction
-		(at 82.55 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "039c7ee0-7eb1-4538-80c7-188f20827f8a")
-	)
-	(junction
 		(at 43.18 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9536,12 +9530,6 @@
 		(uuid "2a08b205-73e0-47e2-968e-a0e90c24e8e8")
 	)
 	(junction
-		(at 142.24 133.35)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2b36415a-e360-4bdb-8858-f358b9ffd260")
-	)
-	(junction
 		(at 22.86 142.24)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9626,6 +9614,12 @@
 		(uuid "4088cf2d-2002-4c4a-a156-72e8f4302878")
 	)
 	(junction
+		(at 137.16 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40ace2da-c57b-4e53-a7b8-458d2600857d")
+	)
+	(junction
 		(at 142.24 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9644,12 +9638,6 @@
 		(uuid "42f1aacf-837d-4f20-b454-ff728aedf01d")
 	)
 	(junction
-		(at 142.24 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4379870e-e195-4bf3-a6d0-3f1e3f5a951b")
-	)
-	(junction
 		(at 87.63 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9666,12 +9654,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "45bd43f1-5a83-41e0-b643-48353dfac151")
-	)
-	(junction
-		(at 142.24 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4677fd39-b376-41e9-95be-2d888cd4dc07")
 	)
 	(junction
 		(at 231.14 142.24)
@@ -9708,6 +9690,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a1f1aab-d98c-4bb6-ad31-6b215da8f271")
+	)
+	(junction
+		(at 81.28 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a905854-9368-4f55-b737-e7f0f31605e9")
 	)
 	(junction
 		(at 22.86 185.42)
@@ -9774,6 +9762,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4fcbe911-ef1d-4a5a-9cce-06a93b9bbe02")
+	)
+	(junction
+		(at 82.55 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5307be0c-f646-4758-aa34-9fb287a652ff")
 	)
 	(junction
 		(at 165.1 81.28)
@@ -9990,12 +9984,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "801f6e03-2ca2-4478-a91b-2f0b18b34c66")
-	)
-	(junction
-		(at 81.28 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "82f628e2-dc38-4def-a8e3-9385ef7af47e")
 	)
 	(junction
 		(at 68.58 88.9)
@@ -10494,6 +10482,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f28e17fb-4eb6-4da9-bfda-3db93bfb352e")
+	)
+	(junction
+		(at 142.24 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3ad2884-4dfa-43ee-9e7b-29e4758594c1")
 	)
 	(junction
 		(at 166.37 40.64)
@@ -11137,16 +11131,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 88.9) (xy 87.63 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ca1ea58-3407-4955-bdce-50d3ac740be2")
-	)
-	(wire
-		(pts
 			(xy 41.91 72.39) (xy 43.18 72.39)
 		)
 		(stroke
@@ -11297,16 +11281,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 64.77) (xy 87.63 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4797e856-d038-4f70-969d-ffa0bdfbe4df")
-	)
-	(wire
-		(pts
 			(xy 73.66 35.56) (xy 73.66 45.72)
 		)
 		(stroke
@@ -11407,16 +11381,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 135.89) (xy 142.24 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5690f48f-50aa-4cb8-8aaf-922a93c85989")
-	)
-	(wire
-		(pts
 			(xy 41.91 95.25) (xy 43.18 95.25)
 		)
 		(stroke
@@ -11454,16 +11418,6 @@
 			(type default)
 		)
 		(uuid "595a12e7-3ce5-4f0f-a38e-b63ce045346c")
-	)
-	(wire
-		(pts
-			(xy 137.16 40.64) (xy 147.32 40.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59d50804-bc66-459f-8454-0f0fbfb22b5f")
 	)
 	(wire
 		(pts
@@ -11527,7 +11481,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 88.9) (xy 74.93 88.9)
+			(xy 74.93 88.9) (xy 81.28 88.9)
 		)
 		(stroke
 			(width 0)
@@ -11664,6 +11618,16 @@
 			(type default)
 		)
 		(uuid "67d9a1fc-ec23-4db9-a138-4391aec0072a")
+	)
+	(wire
+		(pts
+			(xy 137.16 35.56) (xy 137.16 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68ecb5bc-60d8-46f3-8060-9ad8145bf0ec")
 	)
 	(wire
 		(pts
@@ -12037,6 +12001,16 @@
 	)
 	(wire
 		(pts
+			(xy 137.16 38.1) (xy 137.16 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89a2d269-b00f-411d-ad5e-216de70bc734")
+	)
+	(wire
+		(pts
 			(xy 165.1 107.95) (xy 158.75 107.95)
 		)
 		(stroke
@@ -12164,16 +12138,6 @@
 			(type default)
 		)
 		(uuid "94937a5e-f736-44f4-9024-2610b39ff512")
-	)
-	(wire
-		(pts
-			(xy 142.24 133.35) (xy 142.24 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95ba7b0a-a528-4c47-bb4c-88ed23393cb5")
 	)
 	(wire
 		(pts
@@ -12407,6 +12371,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 88.9) (xy 87.63 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af3fa508-4d0a-4fe3-9678-30d70513ecba")
+	)
+	(wire
+		(pts
 			(xy 22.86 137.16) (xy 22.86 139.7)
 		)
 		(stroke
@@ -12474,6 +12448,16 @@
 			(type default)
 		)
 		(uuid "b4fe675c-556b-4394-8c5a-d7f3c6da740d")
+	)
+	(wire
+		(pts
+			(xy 137.16 40.64) (xy 147.32 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b537c33d-fc7c-4b64-aa90-e74c9d74f2cb")
 	)
 	(wire
 		(pts
@@ -12747,16 +12731,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 130.81) (xy 142.24 128.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc456fc8-228b-4efe-bb5a-83b678aa6982")
-	)
-	(wire
-		(pts
 			(xy 68.58 165.1) (xy 68.58 167.64)
 		)
 		(stroke
@@ -12987,6 +12961,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 128.27) (xy 142.24 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd268640-fbc3-4a64-bcae-25e5739a828a")
+	)
+	(wire
+		(pts
 			(xy 262.89 137.16) (xy 260.35 137.16)
 		)
 		(stroke
@@ -12994,6 +12978,16 @@
 			(type default)
 		)
 		(uuid "debf946c-1ecb-4501-a62c-27488942d797")
+	)
+	(wire
+		(pts
+			(xy 82.55 64.77) (xy 87.63 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dee7ac7f-455d-47ab-a589-ec0e9474915f")
 	)
 	(wire
 		(pts
@@ -15272,7 +15266,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00ed9390-16a8-4e0f-a163-5a1de3bf71d0")
-		(property "Reference" "C306"
+		(property "Reference" "C3128"
 			(at 158.75 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15391,8 +15385,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C306")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3128")
 					(unit 1)
 				)
 			)
@@ -15409,7 +15403,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "041f08b9-187c-4b75-8590-411e7a35d416")
-		(property "Reference" "C330"
+		(property "Reference" "C3134"
 			(at 163.83 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15528,8 +15522,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C330")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3134")
 					(unit 1)
 				)
 			)
@@ -15546,7 +15540,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "081dbf93-7643-46df-bc45-3cbcc6cabbfd")
-		(property "Reference" "C329"
+		(property "Reference" "C3133"
 			(at 163.83 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15665,8 +15659,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C329")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3133")
 					(unit 1)
 				)
 			)
@@ -15683,7 +15677,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d020503-3bff-4dce-9141-44be0941e259")
-		(property "Reference" "C335"
+		(property "Reference" "C3107"
 			(at 60.706 20.574 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15802,8 +15796,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C335")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3107")
 					(unit 1)
 				)
 			)
@@ -15820,7 +15814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "114dbdde-a2a6-4eb1-9d78-fbc00f22e67f")
-		(property "Reference" "C333"
+		(property "Reference" "C3142"
 			(at 171.196 124.714 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15939,8 +15933,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C333")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3142")
 					(unit 1)
 				)
 			)
@@ -15957,7 +15951,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12b4b0aa-6f01-40d3-a864-d2581b34d4e1")
-		(property "Reference" "C321"
+		(property "Reference" "C3131"
 			(at 163.83 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16076,8 +16070,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C321")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3131")
 					(unit 1)
 				)
 			)
@@ -16094,7 +16088,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13f041f4-63b8-4741-a6ec-b08fd24cb1d9")
-		(property "Reference" "C327"
+		(property "Reference" "C3127"
 			(at 157.48 113.538 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16213,8 +16207,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C327")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3127")
 					(unit 1)
 				)
 			)
@@ -16231,7 +16225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "16ea0225-0e1f-4826-b607-84e6505018e4")
-		(property "Reference" "C318"
+		(property "Reference" "C3123"
 			(at 155.956 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16350,8 +16344,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C318")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3123")
 					(unit 1)
 				)
 			)
@@ -16369,7 +16363,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a5fda5c-fcd0-495d-b6f4-b3123b6068ac")
-		(property "Reference" "C338"
+		(property "Reference" "C3149"
 			(at 239.014 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16488,8 +16482,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C338")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3149")
 					(unit 1)
 				)
 			)
@@ -16506,7 +16500,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20a0dbcf-7a9c-44fa-9e06-9de87a29cddb")
-		(property "Reference" "C350"
+		(property "Reference" "C3117"
 			(at 74.93 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16625,8 +16619,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C350")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3117")
 					(unit 1)
 				)
 			)
@@ -16644,7 +16638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2305d789-e0f7-47ff-81d7-c4c5faf43465")
-		(property "Reference" "#PWR0315"
+		(property "Reference" "#PWR03103"
 			(at 52.07 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -16703,8 +16697,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0315")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03103")
 					(unit 1)
 				)
 			)
@@ -16721,7 +16715,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "236c4d68-f794-4caa-93a1-15f5f467cbae")
-		(property "Reference" "C322"
+		(property "Reference" "C3137"
 			(at 168.656 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16840,8 +16834,145 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C322")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "!RT_C_0805:C_100uF_0805_6.3V_X5R")
+		(at 81.28 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d5adb9b-b8a5-40c8-993f-c7d4c0556af3")
+		(property "Reference" "C3119"
+			(at 80.01 90.424 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 78.74 94.996 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588894212876484608"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100uF 6.3V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "0805 6.3V X5R"
+			(at 85.09 95.2499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C141660"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM21BR60J107ME15L"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 81.28 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "69f242cb-8790-477e-bf54-fb9ce30e4176")
+		)
+		(pin "1"
+			(uuid "8ee0fb3e-61cd-4384-a932-e7ab4a50584f")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3119")
 					(unit 1)
 				)
 			)
@@ -16858,7 +16989,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e9a4e71-322b-416d-ae49-c3b366f9b285")
-		(property "Reference" "#PWR0312"
+		(property "Reference" "#PWR03105"
 			(at 58.42 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16917,8 +17048,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0312")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03105")
 					(unit 1)
 				)
 			)
@@ -16935,7 +17066,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a0637d0-c285-4321-9b3a-547d056cf0d5")
-		(property "Reference" "C301"
+		(property "Reference" "C3121"
 			(at 145.796 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17054,8 +17185,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C301")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3121")
 					(unit 1)
 				)
 			)
@@ -17072,7 +17203,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ac3b965-088a-44c1-9c1a-f21c228000ad")
-		(property "Reference" "C313"
+		(property "Reference" "C3144"
 			(at 176.53 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17191,8 +17322,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C313")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3144")
 					(unit 1)
 				)
 			)
@@ -17209,7 +17340,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e58f0d4-c03c-4d9b-9410-83dc80590280")
-		(property "Reference" "#PWR0309"
+		(property "Reference" "#PWR03113"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -17268,8 +17399,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0309")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03113")
 					(unit 1)
 				)
 			)
@@ -17286,7 +17417,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f36a520-e1fc-4b40-9899-c2253794e779")
-		(property "Reference" "C314"
+		(property "Reference" "C3106"
 			(at 59.69 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17405,8 +17536,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C314")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3106")
 					(unit 1)
 				)
 			)
@@ -17423,7 +17554,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "416c0c73-e4a3-4e58-a4cd-75f674c31720")
-		(property "Reference" "C312"
+		(property "Reference" "C3141"
 			(at 171.196 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17542,8 +17673,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C312")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3141")
 					(unit 1)
 				)
 			)
@@ -17560,7 +17691,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "455a76df-7d05-48d4-979e-e734a238864d")
-		(property "Reference" "C315"
+		(property "Reference" "C3145"
 			(at 177.546 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17679,8 +17810,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C315")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3145")
 					(unit 1)
 				)
 			)
@@ -17697,7 +17828,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c6a12f8-8ea3-4090-b0de-223cb176a4c1")
-		(property "Reference" "C334"
+		(property "Reference" "C3101"
 			(at 52.07 20.574 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17816,8 +17947,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C334")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3101")
 					(unit 1)
 				)
 			)
@@ -17835,7 +17966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e7d45b6-564a-44ef-91cc-11d9df9b9280")
-		(property "Reference" "#PWR0319"
+		(property "Reference" "#PWR03121"
 			(at 248.92 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -17894,145 +18025,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0319")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "!RT_C_0402:C_4.7uF_0402_10V_X5R")
-		(at 81.28 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4fd73b96-b8e0-4502-ab55-62bbbb8e3dd0")
-		(property "Reference" "C352"
-			(at 80.01 90.424 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 79.248 94.996 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 81.28 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707315714920448"
-			(at 81.28 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 81.28 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "0402 10V X5R"
-			(at 76.708 98.298 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C23733"
-			(at 81.28 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05A475MP5NRNC"
-			(at 81.28 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro Mechanics"
-			(at 81.28 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_Class" "Basic"
-			(at 81.28 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "bcf433a4-8955-4fd3-b87f-f2f68cfbcc6d")
-		)
-		(pin "1"
-			(uuid "7532dfdf-8ec7-4644-9eb5-e87d4987e77c")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C352")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03121")
 					(unit 1)
 				)
 			)
@@ -18049,7 +18043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "518f9fd7-2abe-4578-97a1-d2543edf0161")
-		(property "Reference" "C349"
+		(property "Reference" "C3116"
 			(at 73.66 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18168,8 +18162,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C349")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3116")
 					(unit 1)
 				)
 			)
@@ -18186,7 +18180,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54e47e7e-2347-46b6-be10-ae7d6d477447")
-		(property "Reference" "C326"
+		(property "Reference" "C3126"
 			(at 157.226 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18305,8 +18299,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C326")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3126")
 					(unit 1)
 				)
 			)
@@ -18324,7 +18318,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56c43a69-672d-4d3a-a815-4a5fe955bfb2")
-		(property "Reference" "#PWR0317"
+		(property "Reference" "#PWR03115"
 			(at 220.98 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -18383,8 +18377,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0317")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03115")
 					(unit 1)
 				)
 			)
@@ -18401,7 +18395,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b26de9b-99e1-4a91-91e6-44a4659aafca")
-		(property "Reference" "C344"
+		(property "Reference" "C3109"
 			(at 60.96 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18520,8 +18514,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C344")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3109")
 					(unit 1)
 				)
 			)
@@ -18538,7 +18532,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c59011a-8c9a-4317-bdf3-bbe145b95bb6")
-		(property "Reference" "C311"
+		(property "Reference" "C3105"
 			(at 59.436 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18657,8 +18651,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C311")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3105")
 					(unit 1)
 				)
 			)
@@ -18675,7 +18669,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66518322-d6c1-442f-ba5a-c47c1ac65a39")
-		(property "Reference" "C346"
+		(property "Reference" "C3113"
 			(at 67.31 90.678 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18794,8 +18788,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C346")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3113")
 					(unit 1)
 				)
 			)
@@ -18812,7 +18806,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "691460bf-acfe-402b-aea0-e11c8d502ac4")
-		(property "Reference" "#PWR0320"
+		(property "Reference" "#PWR03118"
 			(at 237.49 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -18871,8 +18865,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0320")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03118")
 					(unit 1)
 				)
 			)
@@ -18889,7 +18883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "696fc5f1-f3ee-4772-8a3e-78d862e0065d")
-		(property "Reference" "C319"
+		(property "Reference" "C3125"
 			(at 157.226 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19008,8 +19002,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C319")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3125")
 					(unit 1)
 				)
 			)
@@ -19027,7 +19021,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69e0ad3c-35e4-4047-97bd-1c97fe069f11")
-		(property "Reference" "C340"
+		(property "Reference" "C3148"
 			(at 234.95 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19145,8 +19139,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C340")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3148")
 					(unit 1)
 				)
 			)
@@ -19163,7 +19157,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "77693118-41d4-4071-9d90-72a6125b9286")
-		(property "Reference" "C304"
+		(property "Reference" "C3102"
 			(at 53.086 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19282,8 +19276,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C304")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3102")
 					(unit 1)
 				)
 			)
@@ -19301,7 +19295,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7afee76e-9d4e-444f-9267-ed6fb511b99c")
-		(property "Reference" "#PWR0303"
+		(property "Reference" "#PWR03122"
 			(at 256.54 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -19360,8 +19354,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0303")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03122")
 					(unit 1)
 				)
 			)
@@ -19378,7 +19372,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7e304f3e-1050-4c8e-8b73-c1bc9ba017c1")
-		(property "Reference" "C348"
+		(property "Reference" "C3115"
 			(at 73.66 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19497,8 +19491,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C348")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3115")
 					(unit 1)
 				)
 			)
@@ -19515,7 +19509,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f7cd831-2792-4680-831f-70fb76a9df32")
-		(property "Reference" "#PWR0311"
+		(property "Reference" "#PWR03104"
 			(at 58.42 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -19574,8 +19568,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0311")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03104")
 					(unit 1)
 				)
 			)
@@ -19592,7 +19586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8293fb86-d478-4947-b0cf-c9b7f5b71889")
-		(property "Reference" "#PWR0307"
+		(property "Reference" "#PWR03112"
 			(at 176.53 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -19651,8 +19645,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0307")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03112")
 					(unit 1)
 				)
 			)
@@ -19669,7 +19663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "841fd45b-f6a7-497c-8c3f-79ef6e5e28ee")
-		(property "Reference" "#PWR0313"
+		(property "Reference" "#PWR03102"
 			(at 50.8 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -19728,8 +19722,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0313")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03102")
 					(unit 1)
 				)
 			)
@@ -19746,7 +19740,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8724bbc6-f843-44e6-a6f9-34c6f2300ade")
-		(property "Reference" "C310"
+		(property "Reference" "C3136"
 			(at 168.91 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19865,8 +19859,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C310")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3136")
 					(unit 1)
 				)
 			)
@@ -19883,7 +19877,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9283e9ea-3197-4610-a75e-fbc7316afdc3")
-		(property "Reference" "C337"
+		(property "Reference" "C3111"
 			(at 67.056 47.244 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20002,8 +19996,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C337")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3111")
 					(unit 1)
 				)
 			)
@@ -20021,7 +20015,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "92b0fc45-216a-4542-9946-7216320fa7a8")
-		(property "Reference" "C339"
+		(property "Reference" "C3150"
 			(at 250.444 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20140,8 +20134,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C339")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3150")
 					(unit 1)
 				)
 			)
@@ -20158,7 +20152,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95bd5e1c-7473-4c3f-ad14-d9c99e802760")
-		(property "Reference" "C328"
+		(property "Reference" "C3132"
 			(at 163.83 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20277,8 +20271,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C328")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3132")
 					(unit 1)
 				)
 			)
@@ -20296,7 +20290,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9864219b-267e-414c-9312-7323ffeb4729")
-		(property "Reference" "C305"
+		(property "Reference" "C3151"
 			(at 255.524 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20415,8 +20409,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C305")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3151")
 					(unit 1)
 				)
 			)
@@ -20434,7 +20428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9941b3f8-f1f7-421c-9609-fada1944b637")
-		(property "Reference" "#PWR0323"
+		(property "Reference" "#PWR03117"
 			(at 231.14 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -20493,8 +20487,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0323")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03117")
 					(unit 1)
 				)
 			)
@@ -20511,7 +20505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b1e054f-0c1a-4121-8c6f-3f87093bbfeb")
-		(property "Reference" "#PWR0302"
+		(property "Reference" "#PWR03109"
 			(at 147.32 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -20570,8 +20564,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0302")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03109")
 					(unit 1)
 				)
 			)
@@ -20588,7 +20582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9c4c6760-cc4f-493f-a9af-ae2ec09a5409")
-		(property "Reference" "C307"
+		(property "Reference" "C3129"
 			(at 162.306 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20707,8 +20701,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C307")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3129")
 					(unit 1)
 				)
 			)
@@ -20725,7 +20719,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cabe4f5-bc9f-4e07-a485-e9cda75ade71")
-		(property "Reference" "C320"
+		(property "Reference" "C3130"
 			(at 162.306 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20844,8 +20838,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C320")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3130")
 					(unit 1)
 				)
 			)
@@ -20862,7 +20856,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0b600f7-7fc5-4f12-aafc-ed5e5116fb28")
-		(property "Reference" "C323"
+		(property "Reference" "C3138"
 			(at 170.18 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20981,8 +20975,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C323")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3138")
 					(unit 1)
 				)
 			)
@@ -20999,7 +20993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a198e446-054b-4f1b-8395-131eb617f715")
-		(property "Reference" "C324"
+		(property "Reference" "C3143"
 			(at 175.006 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21118,8 +21112,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C324")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3143")
 					(unit 1)
 				)
 			)
@@ -21136,7 +21130,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3938e97-c9d2-4210-9eb1-921c6a8b35f9")
-		(property "Reference" "C303"
+		(property "Reference" "C3122"
 			(at 152.4 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21255,8 +21249,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C303")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3122")
 					(unit 1)
 				)
 			)
@@ -21273,7 +21267,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3b6bb9c-6640-49ce-bf82-55ca9bb14b27")
-		(property "Reference" "C316"
+		(property "Reference" "C3146"
 			(at 183.896 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21392,8 +21386,145 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C316")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3146")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "!RT_C_0603:C_47uF_0603_6.3V_X5R")
+		(at 82.55 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4bc8657-4d75-4542-9942-79190683684a")
+		(property "Reference" "C3120"
+			(at 81.026 66.294 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47uF"
+			(at 80.01 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 82.55 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893662289387520"
+			(at 82.55 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "47uF 6.3V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+			(at 82.55 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec" "0603 6.3V X5R"
+			(at 76.454 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C140782"
+			(at 82.55 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R60J476ME15D"
+			(at 82.55 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 82.55 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC_Class" "Extended"
+			(at 82.55 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1b57cef-aaab-4b95-9343-6a293b75a2ae")
+		)
+		(pin "2"
+			(uuid "9f094efe-1a1e-42de-942f-ab812481bf25")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3120")
 					(unit 1)
 				)
 			)
@@ -21410,7 +21541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8cc515c-62d7-48e2-af00-d2e7a1890751")
-		(property "Reference" "C308"
+		(property "Reference" "C3103"
 			(at 53.34 47.498 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21529,8 +21660,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C308")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3103")
 					(unit 1)
 				)
 			)
@@ -21547,7 +21678,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa2d6b41-40c3-4f3e-a3ad-aefe8e760f68")
-		(property "Reference" "#PWR0305"
+		(property "Reference" "#PWR03114"
 			(at 189.23 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -21606,8 +21737,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0305")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03114")
 					(unit 1)
 				)
 			)
@@ -21624,7 +21755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa9fd907-6080-4da9-b2f6-d8a30ef31164")
-		(property "Reference" "C309"
+		(property "Reference" "C3135"
 			(at 164.846 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21743,8 +21874,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C309")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3135")
 					(unit 1)
 				)
 			)
@@ -21762,7 +21893,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aac00fc9-8e3d-404d-bbb2-7bd6d391f006")
-		(property "Reference" "#PWR0318"
+		(property "Reference" "#PWR03119"
 			(at 237.49 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -21821,8 +21952,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0318")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03119")
 					(unit 1)
 				)
 			)
@@ -21840,7 +21971,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ac9c842e-0f66-41e2-a81d-a7f93954f4c4")
-		(property "Reference" "#PWR0301"
+		(property "Reference" "#PWR03123"
 			(at 275.59 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -21899,8 +22030,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0301")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03123")
 					(unit 1)
 				)
 			)
@@ -21917,7 +22048,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af34da1e-35fe-4fbd-9eba-bf1cedf69723")
-		(property "Reference" "C332"
+		(property "Reference" "C3140"
 			(at 169.926 113.284 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22036,8 +22167,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C332")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3140")
 					(unit 1)
 				)
 			)
@@ -22054,7 +22185,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6cd1091-568c-41b7-bd5f-91dafe557a1d")
-		(property "Reference" "C343"
+		(property "Reference" "C3108"
 			(at 60.96 77.978 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22173,8 +22304,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C343")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3108")
 					(unit 1)
 				)
 			)
@@ -22191,7 +22322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc753003-378e-4c70-b94f-77d727961644")
-		(property "Reference" "C351"
+		(property "Reference" "C3118"
 			(at 80.01 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22310,8 +22441,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C351")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3118")
 					(unit 1)
 				)
 			)
@@ -22328,7 +22459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bcd46301-9ec6-4e1e-b5f7-026f4b1b5eee")
-		(property "Reference" "C317"
+		(property "Reference" "C3147"
 			(at 183.896 53.594 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22447,8 +22578,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C317")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3147")
 					(unit 1)
 				)
 			)
@@ -22466,7 +22597,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf1b1903-ce50-43ba-a3cb-50a79bc55f55")
-		(property "Reference" "U1"
+		(property "Reference" "U3101"
 			(at 120.65 15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23754,8 +23885,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "U1")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "U3101")
 					(unit 4)
 				)
 			)
@@ -23772,7 +23903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c4208ea8-8913-4e2d-9f15-82a7c21edd43")
-		(property "Reference" "#PWR0306"
+		(property "Reference" "#PWR03111"
 			(at 157.48 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -23831,8 +23962,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0306")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03111")
 					(unit 1)
 				)
 			)
@@ -23849,7 +23980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8ab560f-d568-4e7f-a5fe-7d0e8ef582ea")
-		(property "Reference" "C345"
+		(property "Reference" "C3112"
 			(at 67.31 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23968,8 +24099,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C345")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3112")
 					(unit 1)
 				)
 			)
@@ -23986,7 +24117,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1fdabbf-822a-43fa-a26a-b60e884ba56f")
-		(property "Reference" "#PWR0321"
+		(property "Reference" "#PWR03120"
 			(at 248.92 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -24045,8 +24176,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0321")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03120")
 					(unit 1)
 				)
 			)
@@ -24063,7 +24194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d34eb50d-a9ab-462e-94a0-0aa024853e0d")
-		(property "Reference" "C325"
+		(property "Reference" "C3124"
 			(at 156.21 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24182,8 +24313,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C325")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3124")
 					(unit 1)
 				)
 			)
@@ -24201,7 +24332,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d557298a-86da-48ff-a3ce-07e3bcc81a87")
-		(property "Reference" "#PWR0322"
+		(property "Reference" "#PWR03116"
 			(at 231.14 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -24260,8 +24391,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0322")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03116")
 					(unit 1)
 				)
 			)
@@ -24278,7 +24409,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d79e42da-7a95-4356-af5f-2288617e5fc2")
-		(property "Reference" "C336"
+		(property "Reference" "C3110"
 			(at 65.786 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24397,145 +24528,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C336")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "!RT_C_0805:C_100uF_0805_6.3V_X5R")
-		(at 82.55 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7c6cecb-df57-4bc3-8ccf-407c7e727808")
-		(property "Reference" "C353"
-			(at 81.28 66.548 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100uF"
-			(at 80.01 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 82.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588894212876484608"
-			(at 82.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100uF 6.3V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
-			(at 82.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec" "0805 6.3V X5R"
-			(at 86.36 71.1199 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "LCSC" "C141660"
-			(at 82.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM21BR60J107ME15L"
-			(at 82.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata Electronics"
-			(at 82.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLC_Class" "Extended"
-			(at 82.55 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "57f5989b-77f7-44f0-8333-8e5a097e220c")
-		)
-		(pin "1"
-			(uuid "f53f46d4-201e-4792-b31e-c602e6732224")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C353")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3110")
 					(unit 1)
 				)
 			)
@@ -24552,7 +24546,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eaadd6d3-77c3-41ff-80ed-ec9650e50938")
-		(property "Reference" "#PWR0316"
+		(property "Reference" "#PWR03108"
 			(at 87.63 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -24611,8 +24605,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0316")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03108")
 					(unit 1)
 				)
 			)
@@ -24629,7 +24623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec6aad24-1811-4bd4-8c3e-5cd0dd125a09")
-		(property "Reference" "C342"
+		(property "Reference" "C3104"
 			(at 54.61 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24748,8 +24742,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C342")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3104")
 					(unit 1)
 				)
 			)
@@ -24766,7 +24760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed152ff5-8135-4e4e-b5e6-5ec4394ac930")
-		(property "Reference" "C347"
+		(property "Reference" "C3114"
 			(at 68.58 66.294 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24885,8 +24879,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C347")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3114")
 					(unit 1)
 				)
 			)
@@ -24903,7 +24897,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef7aeabe-df9b-4216-b12f-38b22d1370ac")
-		(property "Reference" "#PWR0314"
+		(property "Reference" "#PWR03106"
 			(at 73.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -24962,8 +24956,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0314")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03106")
 					(unit 1)
 				)
 			)
@@ -24980,7 +24974,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0c34142-fa49-4afe-b57e-cced2a04c2d4")
-		(property "Reference" "#PWR0308"
+		(property "Reference" "#PWR03110"
 			(at 153.67 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -25039,8 +25033,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0308")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03110")
 					(unit 1)
 				)
 			)
@@ -25059,7 +25053,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f236114c-ea18-4395-8ca0-bfbbc1697d87")
-		(property "Reference" "FB301"
+		(property "Reference" "FB3101"
 			(at 266.7 128.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25174,8 +25168,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "FB301")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "FB3101")
 					(unit 1)
 				)
 			)
@@ -25193,7 +25187,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fac4a57f-61af-4e08-a998-fd39e9523206")
-		(property "Reference" "C302"
+		(property "Reference" "C3152"
 			(at 261.62 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25312,8 +25306,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C302")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3152")
 					(unit 1)
 				)
 			)
@@ -25331,7 +25325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fd17d4d0-e399-40fb-a679-c6de6907c486")
-		(property "Reference" "#PWR0304"
+		(property "Reference" "#PWR03101"
 			(at 17.78 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -25390,8 +25384,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0304")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03101")
 					(unit 1)
 				)
 			)
@@ -25409,7 +25403,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fe8e39a3-90ec-4d6d-b66e-729d0fcd7764")
-		(property "Reference" "#PWR0310"
+		(property "Reference" "#PWR03107"
 			(at 74.93 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -25468,8 +25462,8 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "#PWR0310")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "#PWR03107")
 					(unit 1)
 				)
 			)
@@ -25486,7 +25480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff794060-357a-4b19-980f-bc8ca626b07e")
-		(property "Reference" "C331"
+		(property "Reference" "C3139"
 			(at 169.926 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25605,16 +25599,11 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "C331")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/a946e6a7-7227-45d9-8730-b71ce6dd0c82"
+					(reference "C3139")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "3")
 		)
 	)
 )

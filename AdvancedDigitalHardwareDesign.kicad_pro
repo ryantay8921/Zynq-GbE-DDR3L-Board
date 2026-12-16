@@ -449,6 +449,7 @@
       "footprint_filter": "ignore",
       "footprint_link_issues": "warning",
       "four_way_junction": "ignore",
+      "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
       "isolated_pin_label": "warning",
@@ -469,6 +470,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -518,15 +520,23 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Default",
+        "pattern": "D_(N|P)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
+      "gencad": "",
       "idf": "",
       "netlist": "",
       "plot": "",
+      "pos_files": "",
       "specctra_dsn": "",
       "step": "",
+      "svg": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -694,7 +704,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 0,
+      "hop_over_size_choice": 2,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -715,9 +725,17 @@
     "meta": {
       "version": 1
     },
+    "net_format_name": "",
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
+    "space_save_all_events": true,
+    "spice_current_sheet_as_root": false,
+    "spice_external_command": "spice \"%I\"",
+    "spice_model_current_sheet_as_root": true,
+    "spice_save_all_currents": false,
+    "spice_save_all_dissipations": false,
+    "spice_save_all_voltages": false,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
@@ -725,39 +743,9 @@
         "filename": "AdvancedDigitalHardwareDesign.kicad_sch",
         "name": "Top",
         "uuid": "6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca"
-      },
-      {
-        "filename": "power_input.kicad_sch",
-        "name": "Power_Input",
-        "uuid": "ab3c28b5-0298-4c70-8879-33215633f6af"
-      },
-      {
-        "filename": "zynq_power_decoupling.kicad_sch",
-        "name": "Zynq_Power_Decoupling",
-        "uuid": "f72be4f7-a9aa-45b1-a5fa-9953af514109"
-      },
-      {
-        "filename": "zynq_config.kicad_sch",
-        "name": "Zynq_Config",
-        "uuid": "31ab088b-0ddc-4a27-972e-714888eec7b9"
-      },
-      {
-        "filename": "zynq_ps_mio.kicad_sch",
-        "name": "Zynq_PS_MIO",
-        "uuid": "d4f5238b-8bcd-405a-bce0-67024148329a"
-      },
-      {
-        "filename": "zynq_ddr3.kicad_sch",
-        "name": "Zynq_DDR3",
-        "uuid": "1e4bc99d-cf5b-4518-bc78-e95ec17277fa"
-      },
-      {
-        "filename": "zynq_pl.kicad_sch",
-        "name": "Zynq_PL",
-        "uuid": "c6f1710c-2d1e-45cd-9925-3441a2cce7cf"
       }
     ],
-    "used_designators": "R1-2,R6-9,R102-105,R201-246,R301-309,J1,J201-202,L201-206,L301,CC102,#PWR1-13,#PWR201-241,#PWR301-323,#PWR401-402,#PWR501-502,D1,D5,D100-104,D201-205,D401,D501,U1,U101,U201-207,U301-302,U401,U501,U601,U701,C1-2,C103-106,C201-251,C301-365,Q201,FB301",
+    "used_designators": "#PWR1-13,#PWR201-241,#PWR301-323,#PWR401-417,#PWR501-502,#PWR801-802,#PWR901-923,#PWR1001-1039,#PWR3101-3123,#PWR3201-3207,CC102,D1,D5,D100-104,D201-205,D401,D501,D801,D901-902,D1001-1002,D1201,D3201-3206,L201-206,L301,L901-904,L1001-1004,C1-2,C103-106,C201-251,C301-365,C401-416,C901-952,C1001-1037,C1101-1152,C3101-3152,C3201,FB301,FB401-403,FB901,FB1101,FB3101,J1,J201-202,J901,J1001,Q201,Q901,Q1001,Q3201,R1-2,R6-9,R102-105,R201-246,R301-309,R401-419,R901-933,R1001-1033,R3201-3228,U1,U101,U201-207,U301-302,U401-402,U501,U601,U701,U801,U901-907,U1001-1007,U1101,U1201,U1301,U1401,U1501,U3101,U3201,U3301,U3401,U3501,H3201,SW3201,X401",
     "variants": []
   },
   "sheets": [
@@ -766,27 +754,47 @@
       "Top"
     ],
     [
-      "ab3c28b5-0298-4c70-8879-33215633f6af",
+      "d9b7b437-9a4f-4ef7-a31e-936947b83672",
       "Power_Input"
     ],
     [
-      "f72be4f7-a9aa-45b1-a5fa-9953af514109",
-      "Zynq_Power_Decoupling"
+      "403ab149-a5e8-4ffb-82c9-efbace9428c2",
+      "Zynq"
     ],
     [
-      "31ab088b-0ddc-4a27-972e-714888eec7b9",
-      "Zynq_Config"
+      "1e1390a0-7cc3-4117-9e39-623931b40d03",
+      "USB_Uart_Jtag"
     ],
     [
-      "d4f5238b-8bcd-405a-bce0-67024148329a",
+      "6ef3698a-04f4-48f1-b907-204eab3dcc4a",
+      "DDR3L_memory"
+    ],
+    [
+      "f0f696bc-ee2a-4a11-a487-5f20d9a8d13f",
+      "gb_eth"
+    ],
+    [
+      "4b4d00fb-66e3-49c9-bf3c-7e3b27b74d20",
+      "Connectors"
+    ],
+    [
+      "a946e6a7-7227-45d9-8730-b71ce6dd0c82",
+      "Zynq_power_decoupling"
+    ],
+    [
+      "7288dd14-eed3-45eb-9f52-12b2b05ebdc2",
+      "Zynq_config"
+    ],
+    [
+      "ef48782c-6682-42ea-95d2-913f5b3aea61",
       "Zynq_PS_MIO"
     ],
     [
-      "1e4bc99d-cf5b-4518-bc78-e95ec17277fa",
+      "8a158c1a-738b-4ed4-8633-5f0450a97ca0",
       "Zynq_DDR3"
     ],
     [
-      "c6f1710c-2d1e-45cd-9925-3441a2cce7cf",
+      "f38e3caf-5eb0-4d28-a5a4-080f141abeb7",
       "Zynq_PL"
     ]
   ],

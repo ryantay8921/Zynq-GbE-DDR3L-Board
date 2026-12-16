@@ -7496,7 +7496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "467acaaf-3c70-4e9e-ab23-f4ef2031767a")
-		(property "Reference" "U1"
+		(property "Reference" "U3401"
 			(at 166.37 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8784,22 +8784,11 @@
 		)
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
-				(path "/1e4bc99d-cf5b-4518-bc78-e95ec17277fa"
-					(reference "U1")
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/8a158c1a-738b-4ed4-8633-5f0450a97ca0"
+					(reference "U3401")
 					(unit 3)
 				)
 			)
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/f72be4f7-a9aa-45b1-a5fa-9953af514109"
-					(reference "U1")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "6")
 		)
 	)
 )
