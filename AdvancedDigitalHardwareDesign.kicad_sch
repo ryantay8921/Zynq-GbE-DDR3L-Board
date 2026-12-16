@@ -6,7 +6,7 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
-		(at 39.37 111.76)
+		(at 40.64 95.25)
 		(size 33.02 12.7)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18,11 +18,11 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "1e1390a0-7cc3-4117-9e39-623931b40d03")
 		(property "Sheetname" "USB_Uart_Jtag"
-			(at 39.37 111.0484 0)
+			(at 40.64 94.5384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +33,7 @@
 			)
 		)
 		(property "Sheetfile" "uart_jtag.kicad_sch"
-			(at 39.37 125.0446 0)
+			(at 40.64 108.5346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -200,9 +200,10 @@
 		(stroke
 			(width 0.1524)
 			(type solid)
+			(color 0 0 0 1)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "d9b7b437-9a4f-4ef7-a31e-936947b83672")
 		(property "Sheetname" "Power_Input"

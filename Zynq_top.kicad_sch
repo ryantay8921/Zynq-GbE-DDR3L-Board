@@ -18,7 +18,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "7288dd14-eed3-45eb-9f52-12b2b05ebdc2")
 		(property "Sheetname" "Zynq_config"
@@ -52,7 +52,7 @@
 		)
 	)
 	(sheet
-		(at 118.11 91.44)
+		(at 176.53 74.93)
 		(size 36.83 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +68,7 @@
 		)
 		(uuid "8a158c1a-738b-4ed4-8633-5f0450a97ca0")
 		(property "Sheetname" "Zynq_DDR3"
-			(at 118.11 90.7284 0)
+			(at 176.53 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +79,7 @@
 			)
 		)
 		(property "Sheetfile" "zynq_ddr3.kicad_sch"
-			(at 118.11 111.0746 0)
+			(at 176.53 94.5646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -110,7 +110,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "a946e6a7-7227-45d9-8730-b71ce6dd0c82")
 		(property "Sheetname" "Zynq_power_decoupling"
@@ -156,7 +156,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "ef48782c-6682-42ea-95d2-913f5b3aea61")
 		(property "Sheetname" "Zynq_PS_MIO"
@@ -190,8 +190,8 @@
 		)
 	)
 	(sheet
-		(at 165.1 71.12)
-		(size 55.88 20.32)
+		(at 119.38 91.44)
+		(size 36.83 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -206,7 +206,7 @@
 		)
 		(uuid "f38e3caf-5eb0-4d28-a5a4-080f141abeb7")
 		(property "Sheetname" "Zynq_PL"
-			(at 165.1 70.4084 0)
+			(at 119.38 90.7284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -217,7 +217,7 @@
 			)
 		)
 		(property "Sheetfile" "zynq_pl.kicad_sch"
-			(at 165.1 92.0246 0)
+			(at 119.38 112.3446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

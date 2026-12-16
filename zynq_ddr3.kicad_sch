@@ -7497,7 +7497,7 @@
 		(dnp no)
 		(uuid "467acaaf-3c70-4e9e-ab23-f4ef2031767a")
 		(property "Reference" "U3401"
-			(at 166.37 -6.35 0)
+			(at 131.572 18.542 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7507,7 +7507,7 @@
 			)
 		)
 		(property "Value" "XC7Z010-1CLG400C"
-			(at 166.37 -3.81 0)
+			(at 131.572 21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

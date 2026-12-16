@@ -15587,7 +15587,7 @@
 			"ChEpOqFKo37/P4dvydMC3p3eAAAAAElFTkSuQmCC"
 		)
 	)
-	(global_label "PS_MIO0_501"
+	(global_label "PS_MIO1_500"
 		(shape input)
 		(at 218.44 57.15 180)
 		(fields_autoplaced yes)
@@ -15611,7 +15611,7 @@
 			)
 		)
 	)
-	(global_label "PS_MIO0_505"
+	(global_label "PS_MIO5_500"
 		(shape input)
 		(at 218.44 67.31 180)
 		(fields_autoplaced yes)
@@ -15683,7 +15683,7 @@
 			)
 		)
 	)
-	(global_label "PS_MIO0_506"
+	(global_label "PS_MIO6_500"
 		(shape input)
 		(at 218.44 69.85 180)
 		(fields_autoplaced yes)
@@ -15779,7 +15779,7 @@
 			)
 		)
 	)
-	(global_label "PS_MIO0_503"
+	(global_label "PS_MIO3_500"
 		(shape input)
 		(at 218.44 62.23 180)
 		(fields_autoplaced yes)
@@ -15803,7 +15803,7 @@
 			)
 		)
 	)
-	(global_label "PS_MIO0_502"
+	(global_label "PS_MIO2_500"
 		(shape input)
 		(at 218.44 59.69 180)
 		(fields_autoplaced yes)
@@ -15851,7 +15851,7 @@
 			)
 		)
 	)
-	(global_label "PS_MIO0_507"
+	(global_label "PS_MIO7_500"
 		(shape input)
 		(at 218.44 72.39 180)
 		(fields_autoplaced yes)
@@ -15875,7 +15875,7 @@
 			)
 		)
 	)
-	(global_label "PS_MIO0_508"
+	(global_label "PS_MIO8_500"
 		(shape input)
 		(at 218.44 74.93 180)
 		(fields_autoplaced yes)
@@ -15899,7 +15899,7 @@
 			)
 		)
 	)
-	(global_label "PS_MIO0_504"
+	(global_label "PS_MIO4_500"
 		(shape input)
 		(at 218.44 64.77 180)
 		(fields_autoplaced yes)
