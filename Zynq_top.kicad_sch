@@ -64,7 +64,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "8a158c1a-738b-4ed4-8633-5f0450a97ca0")
 		(property "Sheetname" "Zynq_DDR3"
