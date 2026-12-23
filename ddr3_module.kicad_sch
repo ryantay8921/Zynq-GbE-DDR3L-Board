@@ -2917,6 +2917,72 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Link: UG933 PCB guide, DDR section in chapter 5"
+		(exclude_from_sim no)
+		(at 160.95 123.876 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://docs.amd.com/v/u/en-US/ug933-Zynq-7000-PCB")
+		)
+		(uuid "0f2d4c92-9d70-5e21-8120-434689575e10")
+	)
+	(text "Datasheet: MT41K256M16 (C253882), ball map on page 17"
+		(exclude_from_sim no)
+		(at 160.95 111.663 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.lcsc.com/datasheet/C253882.pdf")
+		)
+		(uuid "75e4466f-8678-5723-95d0-4734f9e9a04d")
+	)
+	(text_box "Which chip is which\nLeft chip: DDR_DQ0-15 (byte lanes 0 and 1).   Right chip: DDR_DQ16-31 (byte lanes 2 and 3)\nAddress, command and clock are shared: route Zynq, first chip, second chip, then the termination"
+		(exclude_from_sim no)
+		(at 160 116.5 0)
+		(size 124 10.33)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0e80923c-4a3b-5985-a3ad-0139e65629f0")
+	)
+	(text_box "MT41K256M16TW-107 DDR3L, 96 balls, x16\nVDD and VDDQ 1.35V (1.283 to 1.45)\nCK J7, CK# K7, CKE K9, CS# L2, RAS# J3, CAS# K3, WE# L3, ODT K1, RESET# T2\nBA0 M2, BA1 N8, BA2 M3\nLow byte: DQ0-7 with LDQS F3, LDQS# G3, LDM E7.   High byte: DQ8-15 with UDQS C7, UDQS# B7, UDM D3\nZQ L8: its own 240R 1% to GND on each chip, never shared\nVREFCA M8 and VREFDQ H1 = DDR_VREF with a cap at each ball\nNC balls J1 J9 L1 L9 M7: leave open"
+		(exclude_from_sim no)
+		(at 160 94 0)
+		(size 124 20.62)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2d74a640-bfa0-5d03-8264-310c2212a633")
+	)
 	(junction
 		(at 119.38 27.94)
 		(diameter 0)

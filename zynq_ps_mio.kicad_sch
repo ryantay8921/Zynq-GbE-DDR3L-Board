@@ -411,8 +411,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U3301"
-				(at 0.762 102.87 0)
+			(property "Reference" "U"
+				(at -11.684 25.908 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -422,7 +422,7 @@
 				)
 			)
 			(property "Value" "XC7Z010-1CLG400C"
-				(at 1.524 100.076 0)
+				(at 0.254 13.208 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -432,7 +432,7 @@
 				)
 			)
 			(property "Footprint" "RT_ICs:FBGA-400_L17.0-W17.0-R20-C20-P0.80-TL"
-				(at 31.75 -8.89 0)
+				(at 6.35 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -443,7 +443,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.lcsc.com/datasheet/C2843417.pdf"
-				(at 31.75 -11.43 0)
+				(at 6.35 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -465,7 +465,7 @@
 				)
 			)
 			(property "Manufacturer" "AMD/XILINX(赛灵思)"
-				(at 11.43 -15.24 0)
+				(at 11.43 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -476,7 +476,7 @@
 				)
 			)
 			(property "MPN" "XC7Z010-1CLG400C"
-				(at 26.67 -19.05 0)
+				(at 11.43 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -487,7 +487,7 @@
 				)
 			)
 			(property "LCSC" "C2843417"
-				(at 10.414 -11.176 0)
+				(at 10.414 -20.574 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -509,40 +509,108 @@
 			)
 			(symbol "XC7Z010-1CLG400C_1_1"
 				(rectangle
-					(start -76.2 71.12)
-					(end -46.99 -59.69)
+					(start -34.29 72.39)
+					(end 34.29 -69.85)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
 					)
 				)
-				(circle
-					(center -48.26 -53.34)
-					(radius 0.38)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 36.83 73.66)
-					(end 64.77 -62.23)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
+				(text "B35 PHY2 RGMII RX"
+					(at -33.02 69.85 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify left)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -44.45 180)
+				(text "B35 PHY2 RGMII TX (22R)"
+					(at -33.02 52.07 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify left)
+					)
+				)
+				(text "B35 PHY2 MDIO/INT/RST"
+					(at -33.02 34.29 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify left)
+					)
+				)
+				(text "B35 LVDS 2.5V"
+					(at -33.02 21.59 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify left)
+					)
+				)
+				(text "B34 PMOD JA"
+					(at 33.02 69.85 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify right)
+					)
+				)
+				(text "B34 PMOD JB"
+					(at 33.02 46.99 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify right)
+					)
+				)
+				(text "B34 SDR CONTROL"
+					(at 33.02 24.13 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify right)
+					)
+				)
+				(text "B34 CONFIG"
+					(at 33.02 3.81 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify right)
+					)
+				)
+				(text "B34 EXP HEADER"
+					(at 33.02 -1.27 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+							(bold yes)
+						)
+						(justify right)
+					)
+				)
+				(pin bidirectional line
+					(at -36.83 -3.81 0)
 					(length 2.54)
 					(name "IO_L2N_T0_AD8N_35"
 						(effects
@@ -559,8 +627,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -46.99 180)
+				(pin bidirectional line
+					(at -36.83 -1.27 0)
 					(length 2.54)
 					(name "IO_L2P_T0_AD8P_35"
 						(effects
@@ -577,8 +645,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -49.53 180)
+				(pin bidirectional line
+					(at -36.83 1.27 0)
 					(length 2.54)
 					(name "IO_L1N_T0_AD0N_35"
 						(effects
@@ -595,8 +663,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -52.07 180)
+				(pin bidirectional line
+					(at -36.83 3.81 0)
 					(length 2.54)
 					(name "IO_L1P_T0_AD0P_35"
 						(effects
@@ -613,8 +681,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -39.37 180)
+				(pin bidirectional line
+					(at -36.83 -8.89 0)
 					(length 2.54)
 					(name "IO_L3N_T0_DQS_AD1N_35"
 						(effects
@@ -631,8 +699,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -36.83 180)
+				(pin bidirectional line
+					(at -36.83 -11.43 0)
 					(length 2.54)
 					(name "IO_L4P_T0_35"
 						(effects
@@ -649,8 +717,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -34.29 180)
+				(pin bidirectional line
+					(at -36.83 -13.97 0)
 					(length 2.54)
 					(name "IO_L4N_T0_35"
 						(effects
@@ -667,8 +735,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -41.91 180)
+				(pin bidirectional line
+					(at -36.83 -6.35 0)
 					(length 2.54)
 					(name "IO_L3P_T0_DQS_AD1P_35"
 						(effects
@@ -685,8 +753,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -31.75 180)
+				(pin bidirectional line
+					(at -36.83 -16.51 0)
 					(length 2.54)
 					(name "IO_L5P_T0_AD9P_35"
 						(effects
@@ -703,8 +771,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -29.21 180)
+				(pin bidirectional line
+					(at -36.83 -19.05 0)
 					(length 2.54)
 					(name "IO_L5N_T0_AD9N_35"
 						(effects
@@ -721,8 +789,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -26.67 180)
+				(pin bidirectional line
+					(at -36.83 -21.59 0)
 					(length 2.54)
 					(name "IO_L6P_T0_35"
 						(effects
@@ -739,8 +807,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -24.13 180)
+				(pin bidirectional line
+					(at -36.83 -24.13 0)
 					(length 2.54)
 					(name "IO_L6N_T0_VREF_35"
 						(effects
@@ -757,8 +825,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 19.05 180)
+				(pin bidirectional line
+					(at -36.83 -46.99 0)
 					(length 2.54)
 					(name "IO_L15P_T2_DQS_AD12P_35"
 						(effects
@@ -775,8 +843,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 21.59 180)
+				(pin bidirectional line
+					(at -36.83 -49.53 0)
 					(length 2.54)
 					(name "IO_L15N_T2_DQS_AD12N_35"
 						(effects
@@ -793,8 +861,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 68.58 180)
+				(pin bidirectional line
+					(at -36.83 29.21 0)
 					(length 2.54)
 					(name "IO_0_35"
 						(effects
@@ -811,8 +879,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 41.91 180)
+				(pin bidirectional line
+					(at -36.83 46.99 0)
 					(length 2.54)
 					(name "IO_L19N_T3_VREF_35"
 						(effects
@@ -829,8 +897,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 24.13 180)
+				(pin bidirectional line
+					(at -36.83 62.23 0)
 					(length 2.54)
 					(name "IO_L16P_T2_35"
 						(effects
@@ -847,8 +915,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 26.67 180)
+				(pin bidirectional line
+					(at -36.83 59.69 0)
 					(length 2.54)
 					(name "IO_L16N_T2_35"
 						(effects
@@ -865,8 +933,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 34.29 180)
+				(pin bidirectional line
+					(at -36.83 57.15 0)
 					(length 2.54)
 					(name "IO_L18P_T2_AD13P_35"
 						(effects
@@ -883,8 +951,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 36.83 180)
+				(pin bidirectional line
+					(at -36.83 54.61 0)
 					(length 2.54)
 					(name "IO_L18N_T2_AD13N_35"
 						(effects
@@ -901,8 +969,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 39.37 180)
+				(pin bidirectional line
+					(at -36.83 49.53 0)
 					(length 2.54)
 					(name "IO_L19P_T3_35"
 						(effects
@@ -919,8 +987,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 8.89 180)
+				(pin bidirectional line
+					(at -36.83 67.31 0)
 					(length 2.54)
 					(name "IO_L13P_T2_MRCC_35"
 						(effects
@@ -937,8 +1005,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 11.43 180)
+				(pin bidirectional line
+					(at -36.83 64.77 0)
 					(length 2.54)
 					(name "IO_L13N_T2_MRCC_35"
 						(effects
@@ -955,8 +1023,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 16.51 180)
+				(pin bidirectional line
+					(at -36.83 6.35 0)
 					(length 2.54)
 					(name "IO_L14N_T2_AD4N_SRCC_35"
 						(effects
@@ -973,8 +1041,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 31.75 180)
+				(pin bidirectional line
+					(at -36.83 24.13 0)
 					(length 2.54)
 					(name "IO_L17N_T2_AD5N_35"
 						(effects
@@ -991,8 +1059,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 46.99 180)
+				(pin bidirectional line
+					(at -36.83 36.83 0)
 					(length 2.54)
 					(name "IO_L20N_T3_AD6N_35"
 						(effects
@@ -1009,8 +1077,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -55.88 180)
+				(pin bidirectional line
+					(at -36.83 31.75 0)
 					(length 2.54)
 					(name "IO_25_35"
 						(effects
@@ -1027,8 +1095,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -54.61 180)
+				(pin bidirectional line
+					(at -36.83 -64.77 0)
 					(length 2.54)
 					(name "IO_L24N_T3_AD15N_35"
 						(effects
@@ -1045,8 +1113,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 13.97 180)
+				(pin bidirectional line
+					(at -36.83 8.89 0)
 					(length 2.54)
 					(name "IO_L14P_T2_AD4P_SRCC_35"
 						(effects
@@ -1063,8 +1131,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -3.81 180)
+				(pin bidirectional line
+					(at -36.83 -44.45 0)
 					(length 2.54)
 					(name "IO_L10N_T1_AD11N_35"
 						(effects
@@ -1081,8 +1149,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 29.21 180)
+				(pin bidirectional line
+					(at -36.83 26.67 0)
 					(length 2.54)
 					(name "IO_L17P_T2_AD5P_35"
 						(effects
@@ -1099,8 +1167,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 44.45 180)
+				(pin bidirectional line
+					(at -36.83 39.37 0)
 					(length 2.54)
 					(name "IO_L20P_T3_AD6P_35"
 						(effects
@@ -1117,8 +1185,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 64.77 180)
+				(pin bidirectional line
+					(at -36.83 -62.23 0)
 					(length 2.54)
 					(name "IO_L24P_T3_AD15P_35"
 						(effects
@@ -1135,8 +1203,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 3.81 180)
+				(pin bidirectional line
+					(at -36.83 19.05 0)
 					(length 2.54)
 					(name "IO_L12P_T1_MRCC_35"
 						(effects
@@ -1153,8 +1221,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 6.35 180)
+				(pin bidirectional line
+					(at -36.83 16.51 0)
 					(length 2.54)
 					(name "IO_L12N_T1_MRCC_35"
 						(effects
@@ -1171,8 +1239,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -6.35 180)
+				(pin bidirectional line
+					(at -36.83 -41.91 0)
 					(length 2.54)
 					(name "IO_L10P_T1_AD11P_35"
 						(effects
@@ -1189,8 +1257,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 54.61 180)
+				(pin bidirectional line
+					(at -36.83 -57.15 0)
 					(length 2.54)
 					(name "IO_L22P_T3_AD7P_35"
 						(effects
@@ -1207,8 +1275,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 57.15 180)
+				(pin bidirectional line
+					(at -36.83 -59.69 0)
 					(length 2.54)
 					(name "IO_L22N_T3_AD7N_35"
 						(effects
@@ -1225,8 +1293,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -1.27 180)
+				(pin bidirectional line
+					(at -36.83 13.97 0)
 					(length 2.54)
 					(name "IO_L11P_T1_SRCC_35"
 						(effects
@@ -1243,8 +1311,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 1.27 180)
+				(pin bidirectional line
+					(at -36.83 11.43 0)
 					(length 2.54)
 					(name "IO_L11N_T1_SRCC_35"
 						(effects
@@ -1261,8 +1329,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -11.43 180)
+				(pin bidirectional line
+					(at -36.83 -36.83 0)
 					(length 2.54)
 					(name "IO_L9P_T1_DQS_AD3P_35"
 						(effects
@@ -1279,8 +1347,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -8.89 180)
+				(pin bidirectional line
+					(at -36.83 -39.37 0)
 					(length 2.54)
 					(name "IO_L9N_T1_DQS_AD3N_35"
 						(effects
@@ -1297,8 +1365,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 59.69 180)
+				(pin bidirectional line
+					(at -36.83 44.45 0)
 					(length 2.54)
 					(name "IO_L23P_T3_35"
 						(effects
@@ -1315,8 +1383,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 62.23 180)
+				(pin bidirectional line
+					(at -36.83 41.91 0)
 					(length 2.54)
 					(name "IO_L23N_T3_35"
 						(effects
@@ -1333,8 +1401,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -16.51 180)
+				(pin bidirectional line
+					(at -36.83 -31.75 0)
 					(length 2.54)
 					(name "IO_L8P_T1_AD10P_35"
 						(effects
@@ -1351,8 +1419,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -13.97 180)
+				(pin bidirectional line
+					(at -36.83 -34.29 0)
 					(length 2.54)
 					(name "IO_L8N_T1_AD10N_35"
 						(effects
@@ -1369,8 +1437,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -21.59 180)
+				(pin bidirectional line
+					(at -36.83 -26.67 0)
 					(length 2.54)
 					(name "IO_L7P_T1_AD2P_35"
 						(effects
@@ -1387,8 +1455,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 -19.05 180)
+				(pin bidirectional line
+					(at -36.83 -29.21 0)
 					(length 2.54)
 					(name "IO_L7N_T1_AD2N_35"
 						(effects
@@ -1405,8 +1473,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 49.53 180)
+				(pin bidirectional line
+					(at -36.83 -52.07 0)
 					(length 2.54)
 					(name "IO_L21P_T3_DQS_AD14P_35"
 						(effects
@@ -1423,8 +1491,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -44.45 52.07 180)
+				(pin bidirectional line
+					(at -36.83 -54.61 0)
 					(length 2.54)
 					(name "IO_L21N_T3_DQS_AD14N_35"
 						(effects
@@ -1441,8 +1509,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -44.45 180)
+				(pin bidirectional line
+					(at 36.83 -64.77 180)
 					(length 2.54)
 					(name "IO_L23P_T3_34"
 						(effects
@@ -1459,8 +1527,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 6.35 180)
+				(pin bidirectional line
+					(at 36.83 -13.97 180)
 					(length 2.54)
 					(name "IO_L13P_T2_MRCC_34"
 						(effects
@@ -1477,8 +1545,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 1.27 180)
+				(pin bidirectional line
+					(at 36.83 -19.05 180)
 					(length 2.54)
 					(name "IO_L14P_T2_SRCC_34"
 						(effects
@@ -1495,8 +1563,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 41.91 180)
+				(pin bidirectional line
+					(at 36.83 19.05 180)
 					(length 2.54)
 					(name "IO_L6P_T0_34"
 						(effects
@@ -1513,8 +1581,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -49.53 180)
+				(pin bidirectional line
+					(at 36.83 8.89 180)
 					(length 2.54)
 					(name "IO_L24P_T3_34"
 						(effects
@@ -1531,8 +1599,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -52.07 180)
+				(pin bidirectional line
+					(at 36.83 6.35 180)
 					(length 2.54)
 					(name "IO_L24N_T3_34"
 						(effects
@@ -1549,8 +1617,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -46.99 180)
+				(pin bidirectional line
+					(at 36.83 -67.31 180)
 					(length 2.54)
 					(name "IO_L23N_T3_34"
 						(effects
@@ -1567,8 +1635,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 3.81 180)
+				(pin bidirectional line
+					(at 36.83 -16.51 180)
 					(length 2.54)
 					(name "IO_L13N_T2_MRCC_34"
 						(effects
@@ -1585,8 +1653,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -1.27 180)
+				(pin bidirectional line
+					(at 36.83 -21.59 180)
 					(length 2.54)
 					(name "IO_L14N_T2_SRCC_34"
 						(effects
@@ -1603,8 +1671,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 39.37 180)
+				(pin bidirectional line
+					(at 36.83 16.51 180)
 					(length 2.54)
 					(name "IO_L6N_T0_VREF_34"
 						(effects
@@ -1621,8 +1689,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -24.13 180)
+				(pin bidirectional line
+					(at 36.83 -44.45 180)
 					(length 2.54)
 					(name "IO_L19P_T3_34"
 						(effects
@@ -1639,8 +1707,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -26.67 180)
+				(pin bidirectional line
+					(at 36.83 -46.99 180)
 					(length 2.54)
 					(name "IO_L19N_T3_VREF_34"
 						(effects
@@ -1657,8 +1725,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -31.75 180)
+				(pin bidirectional line
+					(at 36.83 -52.07 180)
 					(length 2.54)
 					(name "IO_L20N_T3_34"
 						(effects
@@ -1675,8 +1743,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 71.12 180)
+				(pin bidirectional line
+					(at 36.83 13.97 180)
 					(length 2.54)
 					(name "IO_0_34"
 						(effects
@@ -1693,8 +1761,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 67.31 180)
+				(pin bidirectional line
+					(at 36.83 64.77 180)
 					(length 2.54)
 					(name "IO_L1N_T0_34"
 						(effects
@@ -1711,8 +1779,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 64.77 180)
+				(pin bidirectional line
+					(at 36.83 67.31 180)
 					(length 2.54)
 					(name "IO_L1P_T0_34"
 						(effects
@@ -1729,8 +1797,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 62.23 180)
+				(pin bidirectional line
+					(at 36.83 62.23 180)
 					(length 2.54)
 					(name "IO_L2P_T0_34"
 						(effects
@@ -1747,8 +1815,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 46.99 180)
+				(pin bidirectional line
+					(at 36.83 52.07 180)
 					(length 2.54)
 					(name "IO_L5P_T0_34"
 						(effects
@@ -1765,8 +1833,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 44.45 180)
+				(pin bidirectional line
+					(at 36.83 49.53 180)
 					(length 2.54)
 					(name "IO_L5N_T0_34"
 						(effects
@@ -1783,8 +1851,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 26.67 180)
+				(pin bidirectional line
+					(at 36.83 34.29 180)
 					(length 2.54)
 					(name "IO_L9P_T1_DQS_34"
 						(effects
@@ -1801,8 +1869,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -29.21 180)
+				(pin bidirectional line
+					(at 36.83 -49.53 180)
 					(length 2.54)
 					(name "IO_L20P_T3_34"
 						(effects
@@ -1819,8 +1887,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -58.42 180)
+				(pin bidirectional line
+					(at 36.83 11.43 180)
 					(length 2.54)
 					(name "IO_25_34"
 						(effects
@@ -1837,8 +1905,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -3.81 180)
+				(pin bidirectional line
+					(at 36.83 -24.13 180)
 					(length 2.54)
 					(name "IO_L15P_T2_DQS_34"
 						(effects
@@ -1855,8 +1923,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 59.69 180)
+				(pin bidirectional line
+					(at 36.83 59.69 180)
 					(length 2.54)
 					(name "IO_L2N_T0_34"
 						(effects
@@ -1873,8 +1941,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 57.15 180)
+				(pin bidirectional line
+					(at 36.83 1.27 180)
 					(length 2.54)
 					(name "IO_L3P_T0_DQS_PUDC_B_34"
 						(effects
@@ -1891,8 +1959,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 16.51 180)
+				(pin bidirectional line
+					(at 36.83 -3.81 180)
 					(length 2.54)
 					(name "IO_L11P_T1_SRCC_34"
 						(effects
@@ -1909,8 +1977,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 13.97 180)
+				(pin bidirectional line
+					(at 36.83 -6.35 180)
 					(length 2.54)
 					(name "IO_L11N_T1_SRCC_34"
 						(effects
@@ -1927,8 +1995,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 24.13 180)
+				(pin bidirectional line
+					(at 36.83 31.75 180)
 					(length 2.54)
 					(name "IO_L9N_T1_DQS_34"
 						(effects
@@ -1945,8 +2013,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 11.43 180)
+				(pin bidirectional line
+					(at 36.83 -8.89 180)
 					(length 2.54)
 					(name "IO_L12P_T1_MRCC_34"
 						(effects
@@ -1963,8 +2031,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 8.89 180)
+				(pin bidirectional line
+					(at 36.83 -11.43 180)
 					(length 2.54)
 					(name "IO_L12N_T1_MRCC_34"
 						(effects
@@ -1981,8 +2049,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -6.35 180)
+				(pin bidirectional line
+					(at 36.83 -26.67 180)
 					(length 2.54)
 					(name "IO_L15N_T2_DQS_34"
 						(effects
@@ -1999,8 +2067,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 52.07 180)
+				(pin bidirectional line
+					(at 36.83 57.15 180)
 					(length 2.54)
 					(name "IO_L4P_T0_34"
 						(effects
@@ -2017,8 +2085,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 54.61 180)
+				(pin bidirectional line
+					(at 36.83 21.59 180)
 					(length 2.54)
 					(name "IO_L3N_T0_DQS_34"
 						(effects
@@ -2035,8 +2103,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 21.59 180)
+				(pin bidirectional line
+					(at 36.83 29.21 180)
 					(length 2.54)
 					(name "IO_L10P_T1_34"
 						(effects
@@ -2053,8 +2121,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -19.05 180)
+				(pin bidirectional line
+					(at 36.83 -39.37 180)
 					(length 2.54)
 					(name "IO_L18P_T2_34"
 						(effects
@@ -2071,8 +2139,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -34.29 180)
+				(pin bidirectional line
+					(at 36.83 -54.61 180)
 					(length 2.54)
 					(name "IO_L21P_T3_DQS_34"
 						(effects
@@ -2089,8 +2157,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -36.83 180)
+				(pin bidirectional line
+					(at 36.83 -57.15 180)
 					(length 2.54)
 					(name "IO_L21N_T3_DQS_34"
 						(effects
@@ -2107,8 +2175,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -8.89 180)
+				(pin bidirectional line
+					(at 36.83 -29.21 180)
 					(length 2.54)
 					(name "IO_L16P_T2_34"
 						(effects
@@ -2125,8 +2193,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 49.53 180)
+				(pin bidirectional line
+					(at 36.83 54.61 180)
 					(length 2.54)
 					(name "IO_L4N_T0_34"
 						(effects
@@ -2143,8 +2211,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 31.75 180)
+				(pin bidirectional line
+					(at 36.83 39.37 180)
 					(length 2.54)
 					(name "IO_L8P_T1_34"
 						(effects
@@ -2161,8 +2229,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 19.05 180)
+				(pin bidirectional line
+					(at 36.83 26.67 180)
 					(length 2.54)
 					(name "IO_L10N_T1_34"
 						(effects
@@ -2179,8 +2247,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -21.59 180)
+				(pin bidirectional line
+					(at 36.83 -41.91 180)
 					(length 2.54)
 					(name "IO_L18N_T2_34"
 						(effects
@@ -2197,8 +2265,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -39.37 180)
+				(pin bidirectional line
+					(at 36.83 -59.69 180)
 					(length 2.54)
 					(name "IO_L22P_T3_34"
 						(effects
@@ -2215,8 +2283,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -41.91 180)
+				(pin bidirectional line
+					(at 36.83 -62.23 180)
 					(length 2.54)
 					(name "IO_L22N_T3_34"
 						(effects
@@ -2233,8 +2301,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -11.43 180)
+				(pin bidirectional line
+					(at 36.83 -31.75 180)
 					(length 2.54)
 					(name "IO_L16N_T2_34"
 						(effects
@@ -2251,8 +2319,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 29.21 180)
+				(pin bidirectional line
+					(at 36.83 36.83 180)
 					(length 2.54)
 					(name "IO_L8N_T1_34"
 						(effects
@@ -2269,8 +2337,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 36.83 180)
+				(pin bidirectional line
+					(at 36.83 44.45 180)
 					(length 2.54)
 					(name "IO_L7P_T1_34"
 						(effects
@@ -2287,8 +2355,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 34.29 180)
+				(pin bidirectional line
+					(at 36.83 41.91 180)
 					(length 2.54)
 					(name "IO_L7N_T1_34"
 						(effects
@@ -2305,8 +2373,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -13.97 180)
+				(pin bidirectional line
+					(at 36.83 -34.29 180)
 					(length 2.54)
 					(name "IO_L17P_T2_34"
 						(effects
@@ -2323,8 +2391,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 67.31 -16.51 180)
+				(pin bidirectional line
+					(at 36.83 -36.83 180)
 					(length 2.54)
 					(name "IO_L17N_T2_34"
 						(effects
@@ -2354,7 +2422,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 59.69 180)
 					(length 2.54)
 					(name "PS_MIO6_500"
@@ -2372,7 +2440,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 62.23 180)
 					(length 2.54)
 					(name "PS_MIO5_500"
@@ -2390,7 +2458,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 72.39 180)
 					(length 2.54)
 					(name "PS_MIO1_500"
@@ -2408,7 +2476,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -36.83 180)
 					(length 2.54)
 					(name "PS_MIO43_501"
@@ -2426,7 +2494,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -21.59 180)
 					(length 2.54)
 					(name "PS_MIO37_501"
@@ -2444,7 +2512,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -19.05 180)
 					(length 2.54)
 					(name "PS_MIO36_501"
@@ -2462,7 +2530,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -13.97 180)
 					(length 2.54)
 					(name "PS_MIO34_501"
@@ -2480,7 +2548,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -8.89 180)
 					(length 2.54)
 					(name "PS_MIO32_501"
@@ -2498,7 +2566,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 6.35 180)
 					(length 2.54)
 					(name "PS_MIO26_501"
@@ -2516,7 +2584,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 11.43 180)
 					(length 2.54)
 					(name "PS_MIO24_501"
@@ -2534,7 +2602,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 21.59 180)
 					(length 2.54)
 					(name "PS_MIO20_501"
@@ -2552,7 +2620,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 31.75 180)
 					(length 2.54)
 					(name "PS_MIO16_501"
@@ -2570,7 +2638,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 52.07 180)
 					(length 2.54)
 					(name "PS_MIO9_500"
@@ -2588,7 +2656,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 64.77 180)
 					(length 2.54)
 					(name "PS_MIO4_500"
@@ -2606,7 +2674,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 69.85 180)
 					(length 2.54)
 					(name "PS_MIO2_500"
@@ -2624,7 +2692,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -57.15 180)
 					(length 2.54)
 					(name "PS_MIO51_501"
@@ -2642,7 +2710,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 20.32 85.09 180)
 					(length 2.54)
 					(name "PS_SRST_B_501"
@@ -2660,7 +2728,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -49.53 180)
 					(length 2.54)
 					(name "PS_MIO48_501"
@@ -2678,7 +2746,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -54.61 180)
 					(length 2.54)
 					(name "PS_MIO50_501"
@@ -2696,7 +2764,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -46.99 180)
 					(length 2.54)
 					(name "PS_MIO47_501"
@@ -2714,7 +2782,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -41.91 180)
 					(length 2.54)
 					(name "PS_MIO45_501"
@@ -2732,7 +2800,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 16.51 180)
 					(length 2.54)
 					(name "PS_MIO22_501"
@@ -2750,7 +2818,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 26.67 180)
 					(length 2.54)
 					(name "PS_MIO18_501"
@@ -2768,7 +2836,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 39.37 180)
 					(length 2.54)
 					(name "PS_MIO14_500"
@@ -2786,7 +2854,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 46.99 180)
 					(length 2.54)
 					(name "PS_MIO11_500"
@@ -2804,7 +2872,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 20.32 87.63 180)
 					(length 2.54)
 					(name "PS_POR_B_500"
@@ -2822,7 +2890,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 36.83 180)
 					(length 2.54)
 					(name "PS_MIO15_500"
@@ -2840,7 +2908,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -59.69 180)
 					(length 2.54)
 					(name "PS_MIO52_501"
@@ -2858,7 +2926,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -62.23 180)
 					(length 2.54)
 					(name "PS_MIO53_501"
@@ -2876,7 +2944,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -52.07 180)
 					(length 2.54)
 					(name "PS_MIO49_501"
@@ -2894,7 +2962,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -1.27 180)
 					(length 2.54)
 					(name "PS_MIO29_501"
@@ -2912,7 +2980,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -3.81 180)
 					(length 2.54)
 					(name "PS_MIO30_501"
@@ -2930,7 +2998,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 1.27 180)
 					(length 2.54)
 					(name "PS_MIO28_501"
@@ -2948,7 +3016,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -31.75 180)
 					(length 2.54)
 					(name "PS_MIO41_501"
@@ -2966,7 +3034,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -26.67 180)
 					(length 2.54)
 					(name "PS_MIO39_501"
@@ -2984,7 +3052,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 54.61 180)
 					(length 2.54)
 					(name "PS_MIO8_500"
@@ -3002,7 +3070,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 67.31 180)
 					(length 2.54)
 					(name "PS_MIO3_500"
@@ -3020,7 +3088,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 57.15 180)
 					(length 2.54)
 					(name "PS_MIO7_500"
@@ -3038,7 +3106,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 44.45 180)
 					(length 2.54)
 					(name "PS_MIO12_500"
@@ -3056,7 +3124,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 24.13 180)
 					(length 2.54)
 					(name "PS_MIO19_501"
@@ -3074,7 +3142,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 13.97 180)
 					(length 2.54)
 					(name "PS_MIO23_501"
@@ -3092,7 +3160,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 3.81 180)
 					(length 2.54)
 					(name "PS_MIO27_501"
@@ -3110,7 +3178,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -29.21 180)
 					(length 2.54)
 					(name "PS_MIO40_501"
@@ -3128,7 +3196,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -11.43 180)
 					(length 2.54)
 					(name "PS_MIO33_501"
@@ -3146,7 +3214,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -44.45 180)
 					(length 2.54)
 					(name "PS_MIO46_501"
@@ -3164,7 +3232,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 74.93 180)
 					(length 2.54)
 					(name "PS_MIO0_500"
@@ -3182,7 +3250,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 20.32 92.71 180)
 					(length 2.54)
 					(name "PS_CLK_500"
@@ -3200,7 +3268,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 41.91 180)
 					(length 2.54)
 					(name "PS_MIO13_500"
@@ -3218,7 +3286,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 49.53 180)
 					(length 2.54)
 					(name "PS_MIO10_500"
@@ -3236,7 +3304,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 20.32 80.01 180)
 					(length 2.54)
 					(name "PS_MIO_VREF_501"
@@ -3254,7 +3322,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -34.29 180)
 					(length 2.54)
 					(name "PS_MIO42_501"
@@ -3272,7 +3340,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -24.13 180)
 					(length 2.54)
 					(name "PS_MIO38_501"
@@ -3290,7 +3358,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 29.21 180)
 					(length 2.54)
 					(name "PS_MIO17_501"
@@ -3308,7 +3376,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -6.35 180)
 					(length 2.54)
 					(name "PS_MIO31_501"
@@ -3326,7 +3394,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -16.51 180)
 					(length 2.54)
 					(name "PS_MIO35_501"
@@ -3344,7 +3412,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 -39.37 180)
 					(length 2.54)
 					(name "PS_MIO44_501"
@@ -3362,7 +3430,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 19.05 180)
 					(length 2.54)
 					(name "PS_MIO21_501"
@@ -3380,7 +3448,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at 20.32 8.89 180)
 					(length 2.54)
 					(name "PS_MIO25_501"
@@ -3401,8 +3469,8 @@
 			)
 			(symbol "XC7Z010-1CLG400C_3_1"
 				(rectangle
-					(start -31.75 48.26)
-					(end 31.75 -73.66)
+					(start -21.59 48.26)
+					(end 21.59 -73.66)
 					(stroke
 						(width 0)
 						(type default)
@@ -3411,8 +3479,8 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 44.45 0)
+				(pin output line
+					(at -24.13 44.45 0)
 					(length 2.54)
 					(name "PS_DDR_DM0_502"
 						(effects
@@ -3429,8 +3497,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 26.67 0)
+				(pin bidirectional line
+					(at -24.13 26.67 0)
 					(length 2.54)
 					(name "PS_DDR_DQ2_502"
 						(effects
@@ -3447,8 +3515,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 24.13 0)
+				(pin bidirectional line
+					(at -24.13 24.13 0)
 					(length 2.54)
 					(name "PS_DDR_DQ3_502"
 						(effects
@@ -3465,8 +3533,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -55.88 0)
+				(pin bidirectional line
+					(at -24.13 -55.88 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_N0_502"
 						(effects
@@ -3483,8 +3551,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 29.21 0)
+				(pin bidirectional line
+					(at -24.13 29.21 0)
 					(length 2.54)
 					(name "PS_DDR_DQ1_502"
 						(effects
@@ -3501,8 +3569,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -57.15 180)
+				(pin output line
+					(at 24.13 -52.07 180)
 					(length 2.54)
 					(name "PS_DDR_DRST_B_502"
 						(effects
@@ -3519,8 +3587,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 16.51 0)
+				(pin bidirectional line
+					(at -24.13 16.51 0)
 					(length 2.54)
 					(name "PS_DDR_DQ6_502"
 						(effects
@@ -3537,8 +3605,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -53.34 0)
+				(pin bidirectional line
+					(at -24.13 -53.34 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_P0_502"
 						(effects
@@ -3555,8 +3623,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 31.75 0)
+				(pin bidirectional line
+					(at -24.13 31.75 0)
 					(length 2.54)
 					(name "PS_DDR_DQ0_502"
 						(effects
@@ -3573,8 +3641,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 19.05 0)
+				(pin bidirectional line
+					(at -24.13 19.05 0)
 					(length 2.54)
 					(name "PS_DDR_DQ5_502"
 						(effects
@@ -3591,8 +3659,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 21.59 0)
+				(pin bidirectional line
+					(at -24.13 21.59 0)
 					(length 2.54)
 					(name "PS_DDR_DQ4_502"
 						(effects
@@ -3609,8 +3677,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -45.72 180)
+				(pin output line
+					(at 24.13 -12.7 180)
 					(length 2.54)
 					(name "PS_DDR_A13_502"
 						(effects
@@ -3627,8 +3695,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 13.97 0)
+				(pin bidirectional line
+					(at -24.13 13.97 0)
 					(length 2.54)
 					(name "PS_DDR_DQ7_502"
 						(effects
@@ -3645,8 +3713,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 11.43 0)
+				(pin bidirectional line
+					(at -24.13 11.43 0)
 					(length 2.54)
 					(name "PS_DDR_DQ8_502"
 						(effects
@@ -3663,8 +3731,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 8.89 0)
+				(pin bidirectional line
+					(at -24.13 8.89 0)
 					(length 2.54)
 					(name "PS_DDR_DQ9_502"
 						(effects
@@ -3681,8 +3749,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -43.18 180)
+				(pin output line
+					(at 24.13 -10.16 180)
 					(length 2.54)
 					(name "PS_DDR_A12_502"
 						(effects
@@ -3699,8 +3767,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 41.91 0)
+				(pin output line
+					(at -24.13 41.91 0)
 					(length 2.54)
 					(name "PS_DDR_DM1_502"
 						(effects
@@ -3717,8 +3785,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -60.96 0)
+				(pin bidirectional line
+					(at -24.13 -60.96 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_N1_502"
 						(effects
@@ -3735,8 +3803,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -48.26 180)
+				(pin output line
+					(at 24.13 -15.24 180)
 					(length 2.54)
 					(name "PS_DDR_A14_502"
 						(effects
@@ -3753,8 +3821,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -38.1 180)
+				(pin output line
+					(at 24.13 -5.08 180)
 					(length 2.54)
 					(name "PS_DDR_A10_502"
 						(effects
@@ -3771,8 +3839,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -58.42 0)
+				(pin bidirectional line
+					(at -24.13 -58.42 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_P1_502"
 						(effects
@@ -3789,8 +3857,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 6.35 0)
+				(pin bidirectional line
+					(at -24.13 6.35 0)
 					(length 2.54)
 					(name "PS_DDR_DQ10_502"
 						(effects
@@ -3807,8 +3875,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -40.64 180)
+				(pin output line
+					(at 24.13 -7.62 180)
 					(length 2.54)
 					(name "PS_DDR_A11_502"
 						(effects
@@ -3825,8 +3893,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -68.58 180)
+				(pin passive line
+					(at 24.13 -63.5 180)
 					(length 2.54)
 					(name "PS_DDR_VRN_502"
 						(effects
@@ -3843,8 +3911,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -3.81 0)
+				(pin bidirectional line
+					(at -24.13 -3.81 0)
 					(length 2.54)
 					(name "PS_DDR_DQ14_502"
 						(effects
@@ -3861,8 +3929,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -1.27 0)
+				(pin bidirectional line
+					(at -24.13 -1.27 0)
 					(length 2.54)
 					(name "PS_DDR_DQ13_502"
 						(effects
@@ -3879,8 +3947,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 3.81 0)
+				(pin bidirectional line
+					(at -24.13 3.81 0)
 					(length 2.54)
 					(name "PS_DDR_DQ11_502"
 						(effects
@@ -3897,8 +3965,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -66.04 180)
+				(pin passive line
+					(at 24.13 -66.04 180)
 					(length 2.54)
 					(name "PS_DDR_VRP_502"
 						(effects
@@ -3915,8 +3983,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -6.35 0)
+				(pin bidirectional line
+					(at -24.13 -6.35 0)
 					(length 2.54)
 					(name "PS_DDR_DQ15_502"
 						(effects
@@ -3933,8 +4001,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 1.27 0)
+				(pin bidirectional line
+					(at -24.13 1.27 0)
 					(length 2.54)
 					(name "PS_DDR_DQ12_502"
 						(effects
@@ -3951,8 +4019,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -35.56 180)
+				(pin output line
+					(at 24.13 -2.54 180)
 					(length 2.54)
 					(name "PS_DDR_A9_502"
 						(effects
@@ -3969,8 +4037,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -7.62 180)
+				(pin output line
+					(at 24.13 25.4 180)
 					(length 2.54)
 					(name "PS_DDR_BA2_502"
 						(effects
@@ -3987,8 +4055,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -33.02 180)
+				(pin output line
+					(at 24.13 0 180)
 					(length 2.54)
 					(name "PS_DDR_A8_502"
 						(effects
@@ -4005,8 +4073,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -15.24 180)
+				(pin output line
+					(at 24.13 17.78 180)
 					(length 2.54)
 					(name "PS_DDR_A1_502"
 						(effects
@@ -4023,8 +4091,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -20.32 180)
+				(pin output line
+					(at 24.13 12.7 180)
 					(length 2.54)
 					(name "PS_DDR_A3_502"
 						(effects
@@ -4041,8 +4109,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -30.48 180)
+				(pin output line
+					(at 24.13 2.54 180)
 					(length 2.54)
 					(name "PS_DDR_A7_502"
 						(effects
@@ -4059,8 +4127,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -25.4 180)
+				(pin output line
+					(at 24.13 7.62 180)
 					(length 2.54)
 					(name "PS_DDR_A5_502"
 						(effects
@@ -4077,8 +4145,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 35.56 29.21 180)
+				(pin output line
+					(at 24.13 -35.56 180)
 					(length 2.54)
 					(name "PS_DDR_CKP_502"
 						(effects
@@ -4095,8 +4163,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -27.94 180)
+				(pin output line
+					(at 24.13 5.08 180)
 					(length 2.54)
 					(name "PS_DDR_A6_502"
 						(effects
@@ -4113,8 +4181,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -2.54 180)
+				(pin output line
+					(at 24.13 30.48 180)
 					(length 2.54)
 					(name "PS_DDR_BA0_502"
 						(effects
@@ -4131,8 +4199,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 35.56 26.67 180)
+				(pin output line
+					(at 24.13 -38.1 180)
 					(length 2.54)
 					(name "PS_DDR_CKN_502"
 						(effects
@@ -4149,8 +4217,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -17.78 180)
+				(pin output line
+					(at 24.13 15.24 180)
 					(length 2.54)
 					(name "PS_DDR_A2_502"
 						(effects
@@ -4167,8 +4235,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -22.86 180)
+				(pin output line
+					(at 24.13 10.16 180)
 					(length 2.54)
 					(name "PS_DDR_A4_502"
 						(effects
@@ -4185,8 +4253,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 35.56 11.43 180)
+				(pin output line
+					(at 24.13 35.56 180)
 					(length 2.54)
 					(name "PS_DDR_WE_B_502"
 						(effects
@@ -4203,8 +4271,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 35.56 19.05 180)
+				(pin output line
+					(at 24.13 43.18 180)
 					(length 2.54)
 					(name "PS_DDR_CS_B_502"
 						(effects
@@ -4221,8 +4289,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -12.7 180)
+				(pin output line
+					(at 24.13 20.32 180)
 					(length 2.54)
 					(name "PS_DDR_A0_502"
 						(effects
@@ -4239,8 +4307,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 35.56 24.13 180)
+				(pin output line
+					(at 24.13 -33.02 180)
 					(length 2.54)
 					(name "PS_DDR_CKE_502"
 						(effects
@@ -4257,8 +4325,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -52.07 180)
+				(pin output line
+					(at 24.13 -19.05 180)
 					(length 2.54)
 					(name "PS_DDR_ODT_502"
 						(effects
@@ -4275,8 +4343,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -8.89 0)
+				(pin bidirectional line
+					(at -24.13 -8.89 0)
 					(length 2.54)
 					(name "PS_DDR_DQ16_502"
 						(effects
@@ -4293,8 +4361,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -11.43 0)
+				(pin bidirectional line
+					(at -24.13 -11.43 0)
 					(length 2.54)
 					(name "PS_DDR_DQ17_502"
 						(effects
@@ -4311,8 +4379,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 35.56 16.51 180)
+				(pin output line
+					(at 24.13 40.64 180)
 					(length 2.54)
 					(name "PS_DDR_RAS_B_502"
 						(effects
@@ -4329,8 +4397,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 35.56 13.97 180)
+				(pin output line
+					(at 24.13 38.1 180)
 					(length 2.54)
 					(name "PS_DDR_CAS_B_502"
 						(effects
@@ -4347,8 +4415,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -16.51 0)
+				(pin bidirectional line
+					(at -24.13 -16.51 0)
 					(length 2.54)
 					(name "PS_DDR_DQ19_502"
 						(effects
@@ -4365,8 +4433,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -66.04 0)
+				(pin bidirectional line
+					(at -24.13 -63.5 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_P2_502"
 						(effects
@@ -4383,8 +4451,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -13.97 0)
+				(pin bidirectional line
+					(at -24.13 -13.97 0)
 					(length 2.54)
 					(name "PS_DDR_DQ18_502"
 						(effects
@@ -4401,8 +4469,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 34.29 -5.08 180)
+				(pin output line
+					(at 24.13 27.94 180)
 					(length 2.54)
 					(name "PS_DDR_BA1_502"
 						(effects
@@ -4419,8 +4487,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 39.37 0)
+				(pin output line
+					(at -24.13 39.37 0)
 					(length 2.54)
 					(name "PS_DDR_DM2_502"
 						(effects
@@ -4437,8 +4505,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -63.5 0)
+				(pin bidirectional line
+					(at -24.13 -66.04 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_N2_502"
 						(effects
@@ -4455,8 +4523,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -19.05 0)
+				(pin bidirectional line
+					(at -24.13 -19.05 0)
 					(length 2.54)
 					(name "PS_DDR_DQ20_502"
 						(effects
@@ -4473,8 +4541,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -24.13 0)
+				(pin bidirectional line
+					(at -24.13 -24.13 0)
 					(length 2.54)
 					(name "PS_DDR_DQ22_502"
 						(effects
@@ -4491,8 +4559,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -26.67 0)
+				(pin bidirectional line
+					(at -24.13 -26.67 0)
 					(length 2.54)
 					(name "PS_DDR_DQ23_502"
 						(effects
@@ -4509,8 +4577,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -21.59 0)
+				(pin bidirectional line
+					(at -24.13 -21.59 0)
 					(length 2.54)
 					(name "PS_DDR_DQ21_502"
 						(effects
@@ -4527,8 +4595,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -29.21 0)
+				(pin bidirectional line
+					(at -24.13 -29.21 0)
 					(length 2.54)
 					(name "PS_DDR_DQ24_502"
 						(effects
@@ -4545,8 +4613,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -41.91 0)
+				(pin bidirectional line
+					(at -24.13 -44.45 0)
 					(length 2.54)
 					(name "PS_DDR_DQ30_502"
 						(effects
@@ -4563,8 +4631,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -44.45 0)
+				(pin bidirectional line
+					(at -24.13 -46.99 0)
 					(length 2.54)
 					(name "PS_DDR_DQ31_502"
 						(effects
@@ -4581,8 +4649,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -34.29 0)
+				(pin bidirectional line
+					(at -24.13 -34.29 0)
 					(length 2.54)
 					(name "PS_DDR_DQ26_502"
 						(effects
@@ -4599,8 +4667,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -39.37 0)
+				(pin bidirectional line
+					(at -24.13 -41.91 0)
 					(length 2.54)
 					(name "PS_DDR_DQ29_502"
 						(effects
@@ -4617,8 +4685,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -71.12 0)
+				(pin bidirectional line
+					(at -24.13 -71.12 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_N3_502"
 						(effects
@@ -4635,8 +4703,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -68.58 0)
+				(pin bidirectional line
+					(at -24.13 -68.58 0)
 					(length 2.54)
 					(name "PS_DDR_DQS_P3_502"
 						(effects
@@ -4653,8 +4721,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 36.83 0)
+				(pin output line
+					(at -24.13 36.83 0)
 					(length 2.54)
 					(name "PS_DDR_DM3_502"
 						(effects
@@ -4671,8 +4739,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -46.99 0)
+				(pin bidirectional line
+					(at -24.13 -39.37 0)
 					(length 2.54)
 					(name "PS_DDR_DQ28_502"
 						(effects
@@ -4689,8 +4757,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -31.75 0)
+				(pin bidirectional line
+					(at -24.13 -31.75 0)
 					(length 2.54)
 					(name "PS_DDR_DQ25_502"
 						(effects
@@ -4707,8 +4775,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at -34.29 -36.83 0)
+				(pin bidirectional line
+					(at -24.13 -36.83 0)
 					(length 2.54)
 					(name "PS_DDR_DQ27_502"
 						(effects
@@ -4794,7 +4862,7 @@
 					)
 				)
 				(rectangle
-					(start 29.21 59.69)
+					(start 29.21 66.04)
 					(end 46.99 30.48)
 					(stroke
 						(width 0)
@@ -4826,7 +4894,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 39.37 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -4862,7 +4930,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -33.02 180)
 					(length 2.54)
 					(name "VCCO_MIO1_501"
@@ -4916,8 +4984,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 54.61 -38.1 180)
+				(pin power_in line
+					(at 49.53 59.69 180)
 					(length 2.54)
 					(name "VCCO_MIO0_500"
 						(effects
@@ -4952,7 +5020,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -30.48 180)
 					(length 2.54)
 					(name "VCCO_MIO1_501"
@@ -5024,7 +5092,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 44.45 10.16 180)
 					(length 2.54)
 					(name "VCCO_35"
@@ -5042,7 +5110,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 41.91 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -5060,8 +5128,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 54.61 -35.56 180)
+				(pin power_in line
+					(at 49.53 62.23 180)
 					(length 2.54)
 					(name "VCCO_MIO0_500"
 						(effects
@@ -5078,7 +5146,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -27.94 180)
 					(length 2.54)
 					(name "VCCO_MIO1_501"
@@ -5114,7 +5182,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 44.45 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -5150,7 +5218,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -25.4 180)
 					(length 2.54)
 					(name "VCCO_MIO1_501"
@@ -5222,7 +5290,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -5.08 180)
 					(length 2.54)
 					(name "VCCPAUX"
@@ -5240,7 +5308,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -19.05 -93.98 180)
 					(length 2.54)
 					(name "RSVDGND"
@@ -5258,7 +5326,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 133.35 -33.02 180)
 					(length 2.54)
 					(name "VCCBATT_0"
@@ -5276,7 +5344,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 44.45 12.7 180)
 					(length 2.54)
 					(name "VCCO_35"
@@ -5294,7 +5362,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 46.99 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -5312,7 +5380,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 15.24 180)
 					(length 2.54)
 					(name "VCCPINT"
@@ -5330,7 +5398,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 133.35 -39.37 180)
 					(length 2.54)
 					(name "VCCPLL"
@@ -5348,7 +5416,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -7.62 180)
 					(length 2.54)
 					(name "VCCPAUX"
@@ -5384,7 +5452,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 30.48 180)
 					(length 2.54)
 					(name "VCCBRAM"
@@ -5420,7 +5488,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 -7.62 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -5456,7 +5524,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 49.53 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -5474,7 +5542,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -41.91 69.85 180)
 					(length 2.54)
 					(name "PS_DDR_VREF0_502"
@@ -5510,7 +5578,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -2.54 180)
 					(length 2.54)
 					(name "VCCPAUX"
@@ -5546,7 +5614,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 33.02 180)
 					(length 2.54)
 					(name "VCCBRAM"
@@ -5582,7 +5650,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 -5.08 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -5618,7 +5686,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 44.45 15.24 180)
 					(length 2.54)
 					(name "VCCO_35"
@@ -5672,7 +5740,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 17.78 180)
 					(length 2.54)
 					(name "VCCPINT"
@@ -5708,7 +5776,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 133.35 -35.56 180)
 					(length 2.54)
 					(name "VCCADC_0"
@@ -5726,7 +5794,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -19.05 -96.52 180)
 					(length 2.54)
 					(name "GNDADC_0"
@@ -5744,7 +5812,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -22.86 180)
 					(length 2.54)
 					(name "VCCAUX"
@@ -5780,7 +5848,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 -2.54 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -5798,7 +5866,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 44.45 17.78 180)
 					(length 2.54)
 					(name "VCCO_35"
@@ -5834,7 +5902,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 133.35 -44.45 180)
 					(length 2.54)
 					(name "VCCO_0"
@@ -5870,7 +5938,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 0 180)
 					(length 2.54)
 					(name "VCCPAUX"
@@ -5906,7 +5974,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 0 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -5960,7 +6028,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 44.45 20.32 180)
 					(length 2.54)
 					(name "VCCO_35"
@@ -5978,7 +6046,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 52.07 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -5996,7 +6064,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 20.32 180)
 					(length 2.54)
 					(name "VCCPINT"
@@ -6032,7 +6100,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -20.32 180)
 					(length 2.54)
 					(name "VCCAUX"
@@ -6068,7 +6136,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 2.54 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -6140,7 +6208,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 2.54 180)
 					(length 2.54)
 					(name "VCCPAUX"
@@ -6176,7 +6244,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 5.08 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -6212,7 +6280,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 44.45 22.86 180)
 					(length 2.54)
 					(name "VCCO_35"
@@ -6248,7 +6316,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 133.35 -22.86 180)
 					(length 2.54)
 					(name "RSVDVCC3"
@@ -6266,7 +6334,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 22.86 180)
 					(length 2.54)
 					(name "VCCPINT"
@@ -6302,7 +6370,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -17.78 180)
 					(length 2.54)
 					(name "VCCAUX"
@@ -6338,7 +6406,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -10.16 180)
 					(length 2.54)
 					(name "VCCAUX"
@@ -6374,7 +6442,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 7.62 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -6410,7 +6478,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 44.45 180)
 					(length 2.54)
 					(name "VCCO_34"
@@ -6428,7 +6496,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 54.61 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -6446,7 +6514,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -41.91 72.39 180)
 					(length 2.54)
 					(name "PS_DDR_VREF1_502"
@@ -6482,7 +6550,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 25.4 180)
 					(length 2.54)
 					(name "VCCPINT"
@@ -6518,7 +6586,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -15.24 180)
 					(length 2.54)
 					(name "VCCAUX"
@@ -6554,7 +6622,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 10.16 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -6608,7 +6676,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 57.15 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -6626,7 +6694,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 133.35 -25.4 180)
 					(length 2.54)
 					(name "RSVDVCC2"
@@ -6644,7 +6712,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 27.94 180)
 					(length 2.54)
 					(name "VCCPINT"
@@ -6680,7 +6748,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 54.61 -12.7 180)
 					(length 2.54)
 					(name "VCCAUX"
@@ -6716,7 +6784,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 12.7 180)
 					(length 2.54)
 					(name "VCCINT"
@@ -6734,7 +6802,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 46.99 180)
 					(length 2.54)
 					(name "VCCO_34"
@@ -6806,7 +6874,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 133.35 -27.94 180)
 					(length 2.54)
 					(name "RSVDVCC1"
@@ -6842,7 +6910,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 33.02 180)
 					(length 2.54)
 					(name "VCCO_13"
@@ -6896,7 +6964,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 49.53 180)
 					(length 2.54)
 					(name "VCCO_34"
@@ -6914,7 +6982,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 59.69 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -7040,7 +7108,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 35.56 180)
 					(length 2.54)
 					(name "VCCO_13"
@@ -7076,7 +7144,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -45.72 62.23 180)
 					(length 2.54)
 					(name "VCCO_DDR_502"
@@ -7220,7 +7288,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 52.07 180)
 					(length 2.54)
 					(name "VCCO_34"
@@ -7292,7 +7360,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 38.1 180)
 					(length 2.54)
 					(name "VCCO_13"
@@ -7400,7 +7468,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 54.61 180)
 					(length 2.54)
 					(name "VCCO_34"
@@ -7508,7 +7576,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 40.64 180)
 					(length 2.54)
 					(name "VCCO_13"
@@ -7598,7 +7666,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 49.53 57.15 180)
 					(length 2.54)
 					(name "VCCO_34"
@@ -7629,8 +7697,8 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 21.59 0)
+				(pin output line
+					(at 16.51 10.16 180)
 					(length 2.54)
 					(name "TDO_0"
 						(effects
@@ -7647,8 +7715,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 19.05 0)
+				(pin input line
+					(at 16.51 12.7 180)
 					(length 2.54)
 					(name "TCK_0"
 						(effects
@@ -7665,8 +7733,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 24.13 0)
+				(pin input line
+					(at 16.51 7.62 180)
 					(length 2.54)
 					(name "TDI_0"
 						(effects
@@ -7683,8 +7751,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 16.51 0)
+				(pin input line
+					(at 16.51 15.24 180)
 					(length 2.54)
 					(name "TMS_0"
 						(effects
@@ -7701,8 +7769,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 -5.08 0)
+				(pin input line
+					(at 16.51 -21.59 180)
 					(length 2.54)
 					(name "VP_0"
 						(effects
@@ -7719,8 +7787,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 -13.97 0)
+				(pin input line
+					(at 16.51 -12.7 180)
 					(length 2.54)
 					(name "VREFN_0"
 						(effects
@@ -7737,8 +7805,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 2.54 0)
+				(pin input line
+					(at 16.51 2.54 180)
 					(length 2.54)
 					(name "PROGRAM_B_0"
 						(effects
@@ -7755,8 +7823,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 -11.43 0)
+				(pin input line
+					(at 16.51 -15.24 180)
 					(length 2.54)
 					(name "VREFP_0"
 						(effects
@@ -7773,8 +7841,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 -7.62 0)
+				(pin input line
+					(at 16.51 -19.05 180)
 					(length 2.54)
 					(name "VN_0"
 						(effects
@@ -7791,8 +7859,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 0 0)
+				(pin input line
+					(at 16.51 0 180)
 					(length 2.54)
 					(name "CFGBVS_0"
 						(effects
@@ -7809,8 +7877,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 -19.05 0)
+				(pin passive line
+					(at 16.51 -8.89 180)
 					(length 2.54)
 					(name "DXP_0"
 						(effects
@@ -7827,8 +7895,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 -21.59 0)
+				(pin passive line
+					(at 16.51 -6.35 180)
 					(length 2.54)
 					(name "DXN_0"
 						(effects
@@ -7845,8 +7913,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 7.62 0)
+				(pin bidirectional line
+					(at 16.51 24.13 180)
 					(length 2.54)
 					(name "INIT_B_0"
 						(effects
@@ -7863,8 +7931,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 13.97 10.16 0)
+				(pin bidirectional line
+					(at 16.51 21.59 180)
 					(length 2.54)
 					(name "DONE_0"
 						(effects
@@ -9076,14 +9144,201 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "!RT_R_0402:R_49.9R_0402"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "49.9R"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705916650295296"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-55℃~+155℃ 49.9Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Spec" "0402 1%"
+				(at 2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+					(justify left)
+				)
+			)
+			(property "LCSC" "C25120"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0402WGF499JTCE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLC_Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor 49.9R 0402 62.5mW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_49.9R_0402_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_49.9R_0402_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "!easyeda2kicad:ASE-33.333MHZ-LC-T"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U3303"
-				(at 0 8.89 0)
+			(property "Reference" "U"
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -9093,7 +9348,7 @@
 				)
 			)
 			(property "Value" "ASE-33.333MHZ-LC-T"
-				(at 0 6.35 0)
+				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -9169,7 +9424,7 @@
 				)
 			)
 			(property "LCSC" "C1987270"
-				(at 0 -19.05 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -9213,7 +9468,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -12.7 1.27 0)
 					(length 2.54)
 					(name "Tri-State(STBY)"
@@ -9231,7 +9486,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -13.97 90)
 					(length 2.54)
 					(name "GND/Case"
@@ -9249,7 +9504,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 13.97 -1.27 180)
 					(length 2.54)
 					(name "Output"
@@ -9267,7 +9522,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 19.05 270)
 					(length 2.54)
 					(name "Vdd"
@@ -9381,7 +9636,7 @@
 				)
 			)
 			(property "LCSC" "C470426"
-				(at 0 -21.59 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -9487,7 +9742,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 1.27 0)
 					(length 5.08)
 					(name "1"
@@ -9505,7 +9760,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 1.27 180)
 					(length 5.08)
 					(name "2"
@@ -9523,7 +9778,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 -3.81 0)
 					(length 5.08)
 					(name "3"
@@ -9541,7 +9796,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 -3.81 180)
 					(length 5.08)
 					(name "4"
@@ -9568,8 +9823,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U3304"
-				(at -0.254 3.048 0)
+			(property "Reference" "U"
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -9579,7 +9834,7 @@
 				)
 			)
 			(property "Value" "SN74LVC1G07DBVR"
-				(at 0.254 6.35 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -9655,7 +9910,7 @@
 				)
 			)
 			(property "LCSC" "C7829"
-				(at 0 -22.86 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -9678,7 +9933,7 @@
 			)
 			(symbol "SN74LVC1G07DBVR_0_1"
 				(rectangle
-					(start -7.62 13.97)
+					(start -7.62 7.62)
 					(end 7.62 -7.62)
 					(stroke
 						(width 0)
@@ -9784,8 +10039,8 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
-					(at -12.7 -5.08 0)
+				(pin no_connect line
+					(at -12.7 5.08 0)
 					(length 5.08)
 					(name "N.C."
 						(effects
@@ -9802,7 +10057,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -12.7 0 0)
 					(length 5.08)
 					(name "A"
@@ -9820,7 +10075,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -12.7 90)
 					(length 5.08)
 					(name "GND"
@@ -9838,7 +10093,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin open_collector line
 					(at 12.7 0 180)
 					(length 5.08)
 					(name "Y"
@@ -9856,8 +10111,8 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 0 19.05 270)
+				(pin power_in line
+					(at 0 12.7 270)
 					(length 5.08)
 					(name "VCC"
 						(effects
@@ -9883,26 +10138,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Card3301"
-				(at 1.27 2.54 0)
+			(property "Reference" "Card"
+				(at 0 22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Value" "TF-015"
-				(at 1.27 0 0)
+				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
 			(property "Footprint" "easyeda2kicad:TF-SMD_TF-015"
@@ -9972,7 +10225,7 @@
 				)
 			)
 			(property "LCSC" "C113206"
-				(at 0 -35.56 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -10041,7 +10294,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin bidirectional line
 					(at -19.05 -11.43 0)
 					(length 7.62)
 					(name "CMD(DI)"
@@ -10059,7 +10312,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 5.08 17.78 270)
 					(length 7.62)
 					(name "VDD"
@@ -10095,7 +10348,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 10.16 -29.21 90)
 					(length 7.62)
 					(name "VSS"
@@ -10149,7 +10402,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -19.05 7.62 0)
 					(length 7.62)
 					(name "CD"
@@ -10167,7 +10420,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -1.27 -29.21 90)
 					(length 7.62)
 					(name "GND"
@@ -10185,7 +10438,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 1.27 -29.21 90)
 					(length 7.62)
 					(name "GND"
@@ -10203,7 +10456,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 6.35 -29.21 90)
 					(length 7.62)
 					(name "GND"
@@ -10221,7 +10474,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 3.81 -29.21 90)
 					(length 7.62)
 					(name "GND"
@@ -10248,8 +10501,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U3302"
-				(at 0.762 0.254 0)
+			(property "Reference" "U"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -10259,7 +10512,7 @@
 				)
 			)
 			(property "Value" "W25Q128JVSIQTR"
-				(at 0.762 -2.286 0)
+				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -10335,7 +10588,7 @@
 				)
 			)
 			(property "LCSC" "C97521"
-				(at 0 -21.59 0)
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -10390,7 +10643,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -12.7 2.54 0)
 					(length 2.54)
 					(name "~{CS}"
@@ -10408,7 +10661,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -12.7 -2.54 0)
 					(length 2.54)
 					(name "DO"
@@ -10426,7 +10679,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -12.7 -5.08 0)
 					(length 2.54)
 					(name "IO2"
@@ -10444,7 +10697,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 -15.24 90)
 					(length 2.54)
 					(name "GND"
@@ -10462,7 +10715,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -12.7 0 0)
 					(length 2.54)
 					(name "DI"
@@ -10480,7 +10733,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -12.7 -10.16 0)
 					(length 2.54)
 					(name "CLK"
@@ -10498,7 +10751,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin bidirectional line
 					(at -12.7 -7.62 0)
 					(length 2.54)
 					(name "IO3"
@@ -10516,7 +10769,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 0 8.89 270)
 					(length 2.54)
 					(name "VCC"
@@ -10792,6 +11045,124 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Datasheet: W25Q128JV (C97521)"
+		(exclude_from_sim no)
+		(at 88.95 187.89 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.lcsc.com/datasheet/C97521.pdf")
+		)
+		(uuid "00d96900-3a88-55ff-a01b-13f38f2db302")
+	)
+	(text "Datasheet: TF-015 (C113206)"
+		(exclude_from_sim no)
+		(at 132.95 178.17 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.lcsc.com/datasheet/C113206.pdf")
+		)
+		(uuid "552f19ec-d713-5019-bc86-d30e1f9ec96f")
+	)
+	(text "Datasheet: Abracon ASE"
+		(exclude_from_sim no)
+		(at 132.95 190.23 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://abracon.com/Oscillators/ASEseries.pdf")
+		)
+		(uuid "63cfafe6-afe1-5a87-8388-66d95e790b2f")
+	)
+	(text "Datasheet: SN74LVC1G07"
+		(exclude_from_sim no)
+		(at 223.95 156.81 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf")
+		)
+		(uuid "7d55f8f7-95b0-5ce8-bc55-e64ac1e57ad8")
+	)
+	(text "Link: UG865 pin definitions"
+		(exclude_from_sim no)
+		(at 55.95 128.71 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://docs.amd.com/v/u/en-US/ug865-Zynq-7000-Pkg-Pinout")
+		)
+		(uuid "c9e173d2-2219-5c30-a316-0b443037dda6")
+	)
+	(text "Link: UG585 MIO chapter"
+		(exclude_from_sim no)
+		(at 55.95 127.09 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://docs.amd.com/r/en-US/ug585-zynq-7000-SoC-TRM")
+		)
+		(uuid "f3937cd4-3b77-5438-a242-a37902835fa8")
+	)
+	(text_box "ASE-33.333MHz oscillator\n1 enable: high or open = running\n2 GND, 3 output, 4 Vdd 3.135 to 3.465V\nPS_CLK (E7) accepts 30 to 60MHz"
+		(exclude_from_sim no)
+		(at 132 182.6 0)
+		(size 44.3 10.2)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "0a234ad9-6d96-53bb-8277-599d7eaa7d5d")
+	)
+	(text_box "W25Q128JVSIQ QSPI flash\n1 CS = MIO1 (A7)\n5 DI, IO0 = MIO2 (B8)\n2 DO, IO1 = MIO3 (D6)\n3 IO2 = MIO4 (B7)\n7 IO3 = MIO5 (A6)\n6 CLK = MIO6 (A5)\n8 VCC 2.7 to 3.6V, 4 GND\nIQ suffix: quad mode always on\nRun at 40MHz or less: above that\nthe Zynq needs MIO8 free, and\nours is the UART TX"
+		(exclude_from_sim no)
+		(at 88 167.3 0)
+		(size 43 23.16)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "12907ca6-b2cb-578c-865d-75497fc435c2")
+	)
 	(text_box "Status LED"
 		(exclude_from_sim no)
 		(at 181.61 21.59 0)
@@ -10931,6 +11302,66 @@
 			(justify left top)
 		)
 		(uuid "816c439f-df92-409b-b952-c6e48be9e6ce")
+	)
+	(text_box "SN74LVC1G07 open-drain buffer\n1 NC, 2 A in, 3 GND, 4 Y out, 5 VCC 1.65 to 5.5V\nY only pulls low, so it needs the pull-up"
+		(exclude_from_sim no)
+		(at 223 150.8 0)
+		(size 61.5 8.58)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "ba73831c-143a-5895-9108-222e8608b4d6")
+	)
+	(text_box "TF-015 microSD on SD1 (3.3V)\n7 DAT0 = MIO10 (E9), 8 DAT1 = MIO13 (E8)\n1 DAT2 = MIO14 (C5), 2 DAT3 = MIO15 (C8)\n3 CMD = MIO11 (C6), 5 CLK = MIO12 (D9)\n4 VDD, 6 VSS\n9 CD = MIO0 (E6): low = card inserted"
+		(exclude_from_sim no)
+		(at 132 167.3 0)
+		(size 44.3 13.44)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "cd09e500-c48e-544c-a276-3c8a2dacec60")
+	)
+	(text_box "XC7Z010 MIO, special pins\nBank 500 (MIO0-15) = 3.3V\nBank 501 (MIO16-53) = 1.8V, no 3.3V here\nPS_POR_B C7: low until supplies are up\nPS_SRST_B B10: bank 501, so 1.8V\nPS_MIO_VREF E11: 0.9V, needed for RGMII\nMIO7 and MIO8 can only be outputs"
+		(exclude_from_sim no)
+		(at 55 114.6 0)
+		(size 50.5 16.68)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "d7dd542f-9192-529d-b924-4a670f76981e")
 	)
 	(text_box "PS Clock(33.33 MHz)"
 		(exclude_from_sim no)
@@ -11219,7 +11650,7 @@
 		(uuid "a1962768-d2b5-446c-93cb-4a6f3b316625")
 	)
 	(no_connect
-		(at 233.68 48.26)
+		(at 233.68 38.1)
 		(uuid "b24643d3-f839-444a-8aac-e0df94b70c13")
 	)
 	(no_connect
@@ -11495,16 +11926,6 @@
 			(type default)
 		)
 		(uuid "37f7da83-7b28-479e-8ce1-0ec3c8f3750f")
-	)
-	(wire
-		(pts
-			(xy 153.67 111.76) (xy 153.67 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38fb607e-d233-4b10-9bf8-91cece9583fe")
 	)
 	(wire
 		(pts
@@ -15233,19 +15654,18 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 233.68 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "45ff733f-839a-4bdc-8eff-67c7d6c09d57")
-		(property "Reference" "#PWR03310"
-			(at 233.68 46.99 0)
+	(global_label "PG_3V3"
+		(shape input)
+		(at 233.68 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "25611b58-e812-528e-8cf6-4eee812f83c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.68 43.18 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15253,60 +15673,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "PG_3V3"
-			(at 234.188 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 233.68 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 233.68 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1a8b94b5-1b57-4fde-bf0e-2ea88e04081f")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/ef48782c-6682-42ea-95d2-913f5b3aea61"
-					(reference "#PWR03310")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
@@ -15399,7 +15766,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c6a2b5a-b03e-448c-bb3a-bc3bc3e56868")
-		(property "Reference" "U3301"
+		(property "Reference" "U301"
 			(at 33.782 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16688,7 +17055,7 @@
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
 				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/403ab149-a5e8-4ffb-82c9-efbace9428c2/ef48782c-6682-42ea-95d2-913f5b3aea61"
-					(reference "U3301")
+					(reference "U301")
 					(unit 2)
 				)
 			)
@@ -20553,7 +20920,7 @@
 		)
 	)
 	(symbol
-		(lib_id "!RT_R_0402:R_22R_0402")
+		(lib_id "!RT_R_0402:R_49.9R_0402")
 		(at 138.43 143.51 90)
 		(unit 1)
 		(body_style 1)
@@ -20573,7 +20940,7 @@
 				)
 			)
 		)
-		(property "Value" "22R"
+		(property "Value" "49.9R"
 			(at 138.43 148.844 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20594,7 +20961,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705910383595520"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705916650295296"
 			(at 138.43 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -20605,7 +20972,7 @@
 				)
 			)
 		)
-		(property "Description" "-55℃~+155℃ 22Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount"
+		(property "Description" "-55℃~+155℃ 49.9Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount"
 			(at 138.43 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -20626,7 +20993,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25092"
+		(property "LCSC" "C25120"
 			(at 138.43 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -20637,7 +21004,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF220JTCE"
+		(property "MPN" "0402WGF499JTCE"
 			(at 138.43 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -21368,6 +21735,16 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 246.38 24.13) (xy 246.38 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21bc475e-e49b-56cc-bd2c-f3fe6cad704d")
 	)
 	(symbol
 		(lib_id "!RT_R_0402:R_12k_0402")

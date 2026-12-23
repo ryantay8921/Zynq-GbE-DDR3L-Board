@@ -513,6 +513,34 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "name": "GND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgb(0, 150, 0)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "HighSpeed",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 110, 255)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "LowSpeed",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgb(140, 0, 190)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgb(220, 0, 0)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -522,8 +550,276 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": "D_(N|P)"
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GNDPWR"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+*"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "DDR_VREF"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "1V8_FTDI"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/ETH?_AVDD33"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/ETH?_VCORE"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/ETH?_VDDIO"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/J?_3v3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/EXP_3v3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U*-VCCPLL)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U*-VPHY)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U*-VPLL)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U*-LX)"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "Net-(U*-REG_OUT*)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_DQ*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_DM*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_A*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_BA*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_CK_*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_CS_N"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_ODT"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_RAS_N"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_CAS_N"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "DDR_WE_N"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "ETH_RX*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "ETH_TX*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "ETH2_RX*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "ETH2_TX*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U*-*RXD?)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U*-*RXC*)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(RJ*-MDI*)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "LVDS*"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "D_P"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "D_N"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U*-XTAL_*)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U*-OSCI)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U*-OSCO)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "E7"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U*-Output)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301A-IO_L19P_T3_35)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301A-IO_L19N_T3_VREF_35)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301A-IO_L20P_T3_AD6P_35)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301A-IO_L20N_T3_AD6N_35)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301A-IO_L23P_T3_35)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301A-IO_L23N_T3_35)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301B-PS_MIO16_501)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301B-PS_MIO17_501)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301B-PS_MIO18_501)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301B-PS_MIO19_501)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301B-PS_MIO20_501)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U301B-PS_MIO21_501)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "PS_MIO1_500"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "PS_MIO2_500"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "PS_MIO3_500"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "PS_MIO4_500"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "PS_MIO5_500"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "PS_MIO6_500"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(U3302-CLK)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "Net-(Card*-CLK*)"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "C5"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "C6"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "C8"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "D9"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "E8"
+      },
+      {
+        "netclass": "HighSpeed",
+        "pattern": "E9"
+      },
+      {
+        "netclass": "LowSpeed",
+        "pattern": "*"
       }
     ]
   },
@@ -745,7 +1041,7 @@
         "uuid": "6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca"
       }
     ],
-    "used_designators": "#PWR1-13,#PWR201-241,#PWR301-323,#PWR401-417,#PWR501-517,#PWR601-609,#PWR701-726,#PWR801-802,#PWR901-923,#PWR1001-1039,#PWR3101-3123,#PWR3201-3207,#PWR3301-3316,#PWR3401-3405,CC102,D1,D5,D100-104,D201-205,D401,D501,D801,D901-902,D1001-1002,D1201,D3201-3206,D3301,L201-206,L301,L601,L901-904,L1001-1004,C1-2,C103-106,C201-251,C301-365,C401-416,C501-564,C601-628,C701-725,C901-952,C1001-1037,C1101-1152,C3101-3152,C3201,C3301-3308,C3401-3412,FB301,FB401-403,FB601,FB901,FB1101,FB3101,J1,J201-202,J701-702,J901,J1001,Q201,Q901,Q1001,Q3201,R1-2,R6-9,R102-105,R201-246,R301-309,R401-419,R501-503,R601-627,R701-739,R901-933,R1001-1033,R3201-3228,R3301-3326,R3401-3429,U1,U101,U201-207,U301-302,U401-402,U501-502,U601-602,U701-709,U801,U901-907,U1001-1007,U1101,U1201,U1301,U1401,U1501,U3101,U3201,U3301-3304,U3401,U3501,H701,H3201,SW3201,SW3301-3302,X401,X601,Card3301,RJ601",
+    "used_designators": "#PWR1-13,#PWR201-241,#PWR301-323,#PWR401-417,#PWR501-517,#PWR601-609,#PWR701-735,#PWR801-826,#PWR901-923,#PWR1001-1039,#PWR3101-3123,#PWR3201-3207,#PWR3301-3316,#PWR3401-3405,#PWR3501,CC102,D1,D5,D100-104,D201-205,D401,D501,D801,D901-902,D1001-1002,D1201,D3201-3206,D3301,L201-206,L301,L601,L701,L901-904,L1001-1004,C1-2,C103-106,C201-251,C301-365,C401-416,C501-564,C601-628,C701-731,C801-813,C901-952,C1001-1037,C1101-1152,C3101-3152,C3201,C3301-3308,C3401-3412,FB301,FB401-403,FB601,FB701,FB901,FB1101,FB3101,J1,J201-202,J701-702,J801-802,J901,J1001,Q201,Q901,Q1001,Q3201,R1-2,R6-9,R102-105,R201-246,R301-309,R401-419,R501-503,R601-627,R701-754,R801-832,R901-933,R1001-1033,R3201-3228,R3301-3326,R3401-3429,R3501-3507,U1,U101,U201-207,U301-302,U401-402,U501-502,U601-602,U701-709,U801-805,U901-907,U1001-1007,U1101,U1201,U1301,U1401,U1501,U3101,U3201,U3301-3304,U3401,U3501,H701,H801,H3201,SW3201,SW3301-3302,X401,X601,X701,Card3301,RJ601,RJ701",
     "variants": []
   },
   "sheets": [
@@ -774,12 +1070,12 @@
       "gb_eth"
     ],
     [
-      "4b4d00fb-66e3-49c9-bf3c-7e3b27b74d20",
-      "Connectors"
-    ],
-    [
       "6e7ebc1a-7bec-47d8-9d46-c2baa79b7194",
       "gb_eth_2"
+    ],
+    [
+      "4b4d00fb-66e3-49c9-bf3c-7e3b27b74d20",
+      "Connectors"
     ],
     [
       "a946e6a7-7227-45d9-8730-b71ce6dd0c82",

@@ -202,7 +202,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "f38e3caf-5eb0-4d28-a5a4-080f141abeb7")
 		(property "Sheetname" "Zynq_PL"

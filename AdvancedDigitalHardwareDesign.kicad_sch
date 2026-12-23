@@ -64,7 +64,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "403ab149-a5e8-4ffb-82c9-efbace9428c2")
 		(property "Sheetname" "Zynq"
@@ -138,7 +138,7 @@
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
 				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca"
-					(page "7")
+					(page "8")
 				)
 			)
 		)
@@ -156,7 +156,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "6e7ebc1a-7bec-47d8-9d46-c2baa79b7194")
 		(property "Sheetname" "gb_eth_2"
@@ -184,7 +184,7 @@
 		(instances
 			(project "AdvancedDigitalHardwareDesign"
 				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca"
-					(page "9")
+					(page "7")
 				)
 			)
 		)
@@ -295,7 +295,7 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0)
+			(color 0 132 0 1)
 		)
 		(uuid "f0f696bc-ee2a-4a11-a487-5f20d9a8d13f")
 		(property "Sheetname" "gb_eth"

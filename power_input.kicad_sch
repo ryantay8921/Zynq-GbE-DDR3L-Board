@@ -5,6 +5,121 @@
 	(uuid "f8ef5b40-2568-40ab-b3e5-5bbcdeef6247")
 	(paper "A4")
 	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "!RT_C_0402:C_100nF_0402_50V_X7R"
 			(pin_numbers
 				(hide yes)
@@ -1366,6 +1481,406 @@
 				)
 			)
 			(symbol "C_4.7uF_0402_10V_X5R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "!RT_C_0805:C_10uF_0805_25V_X5R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.048 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10uF"
+				(at 3.048 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Spec" "0805 25V X5R"
+				(at 3.048 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+					(justify left)
+				)
+			)
+			(property "LCSC" "C15850"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL21A106KAYNNNE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro Mechanics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLC_Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C cap capacitor mlcc 10uF 0805 25V X5R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_10uF_0805_25V_X5R_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_10uF_0805_25V_X5R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "!RT_C_1206:C_22uF_1206_25V_X5R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 3.048 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "22uF"
+				(at 3.048 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178554275246080"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Spec" "1206 25V X5R"
+				(at 3.048 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+					(justify left)
+				)
+			)
+			(property "LCSC" "C12891"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "CL31A226KAHNNNE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Samsung Electro Mechanics"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLC_Class" "Basic"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "C cap capacitor mlcc 22uF 1206 25V X5R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_22uF_1206_25V_X5R_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_22uF_1206_25V_X5R_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 3.048)
@@ -3367,7 +3882,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
+		(symbol "!easyeda2kicad:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -3879,9 +4394,8 @@
 					)
 				)
 				(pin no_connect line
-					(at 15.24 -12.7 180)
+					(at -10.16 12.7 0)
 					(length 5.08)
-					(hide yes)
 					(name "SBU1"
 						(effects
 							(font
@@ -4026,9 +4540,8 @@
 					)
 				)
 				(pin no_connect line
-					(at 15.24 -15.24 180)
+					(at -10.16 10.16 0)
 					(length 5.08)
-					(hide yes)
 					(name "SBU2"
 						(effects
 							(font
@@ -4111,7 +4624,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U1"
+			(property "Reference" "U"
 				(at 20.32 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4247,7 +4760,7 @@
 						(type none)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 0 0 0)
 					(length 7.62)
 					(name "IN"
@@ -4265,7 +4778,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 0 -2.54 0)
 					(length 7.62)
 					(name "IN"
@@ -4283,7 +4796,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 0 -5.08 0)
 					(length 7.62)
 					(name "IN"
@@ -4301,7 +4814,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 0 -13.97 0)
 					(length 7.62)
 					(name "VCP"
@@ -4319,7 +4832,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 0 -21.59 0)
 					(length 7.62)
 					(name "ILIM"
@@ -4337,7 +4850,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 40.64 -25.4 180)
 					(length 7.62)
 					(name "SS"
@@ -4355,7 +4868,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 40.64 -15.24 180)
 					(length 7.62)
 					(name "EN"
@@ -4373,7 +4886,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin power_out line
 					(at 40.64 2.54 180)
 					(length 7.62)
 					(name "OUT"
@@ -4391,7 +4904,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin passive line
 					(at 40.64 0 180)
 					(length 7.62)
 					(name "OUT"
@@ -4409,7 +4922,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin passive line
 					(at 40.64 -2.54 180)
 					(length 7.62)
 					(name "OUT"
@@ -4429,7 +4942,7 @@
 				)
 			)
 			(symbol "LS1205EVD33_1_1"
-				(pin power_out line
+				(pin power_in line
 					(at 19.05 -40.64 90)
 					(length 7.62)
 					(name "GND"
@@ -4450,14 +4963,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SY8003ADFC_1"
+		(symbol "!easyeda2kicad:SY8003ADFC"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U202"
-				(at 0.508 -2.286 0)
+			(property "Reference" "U"
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4467,7 +4980,7 @@
 				)
 			)
 			(property "Value" "SY8003ADFC"
-				(at 0 -0.254 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4542,6 +5055,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C178236"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "DC-DC Converters"
 				(at 0 0 0)
 				(show_name no)
@@ -4553,7 +5077,7 @@
 					)
 				)
 			)
-			(symbol "SY8003ADFC_1_0_1"
+			(symbol "SY8003ADFC_0_1"
 				(rectangle
 					(start -10.16 10.16)
 					(end 10.16 -10.16)
@@ -4576,7 +5100,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 12.7 -6.35 180)
 					(length 2.54)
 					(name "FB"
@@ -4594,7 +5118,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin open_collector line
 					(at 12.7 7.62 180)
 					(length 2.54)
 					(name "PG"
@@ -4612,7 +5136,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -12.7 -3.81 0)
 					(length 2.54)
 					(name "IN"
@@ -4630,7 +5154,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -3.81 -12.7 90)
 					(length 2.54)
 					(name "PGND"
@@ -4648,7 +5172,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin output line
 					(at 12.7 1.27 180)
 					(length 2.54)
 					(name "LX"
@@ -4666,7 +5190,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -12.7 7.62 0)
 					(length 2.54)
 					(name "EN"
@@ -4684,7 +5208,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -1.27 -12.7 90)
 					(length 2.54)
 					(name "SGND"
@@ -4702,7 +5226,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 1.27 -12.7 90)
 					(length 2.54)
 					(name "PGND"
@@ -4721,7 +5245,7 @@
 					)
 				)
 			)
-			(symbol "SY8003ADFC_1_1_1"
+			(symbol "SY8003ADFC_1_1"
 				(pin no_connect line
 					(at 12.7 -13.97 180)
 					(length 2.54)
@@ -4744,301 +5268,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SY8003ADFC_2"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U202"
-				(at 0.508 -2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SY8003ADFC"
-				(at 0 -0.254 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "easyeda2kicad:DFN-8_L2.0-W2.0-P0.50-LS2.0-BL-EP"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/DC-DC-Converters_Silergy_SY8003ADFC_SY8003ADFC_C178236.html"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Silergy(矽力杰)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "SY8003ADFC"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C178236"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "DC-DC Converters"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SY8003ADFC_2_0_1"
-				(rectangle
-					(start -10.16 10.16)
-					(end 10.16 -10.16)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(circle
-					(center -8.89 3.81)
-					(radius 0.38)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 -6.35 180)
-					(length 2.54)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 7.62 180)
-					(length 2.54)
-					(name "PG"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 -3.81 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -3.81 -12.7 90)
-					(length 2.54)
-					(name "PGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 12.7 1.27 180)
-					(length 2.54)
-					(name "LX"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -12.7 7.62 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at -1.27 -12.7 90)
-					(length 2.54)
-					(name "SGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 1.27 -12.7 90)
-					(length 2.54)
-					(name "PGND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SY8003ADFC_2_1_1"
-				(pin no_connect line
-					(at 12.7 -13.97 180)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "easyeda2kicad:0402WGF1243TCE"
+		(symbol "!easyeda2kicad:0402WGF1243TCE"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5130,6 +5360,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C36777"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Resistors"
 				(at 0 0 0)
 				(show_name no)
@@ -5153,7 +5394,7 @@
 						(type background)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -5171,7 +5412,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -5192,7 +5433,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:0402WGF2003TCE"
+		(symbol "!easyeda2kicad:0402WGF2003TCE"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5284,6 +5525,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C25764"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Resistors"
 				(at 0 0 0)
 				(show_name no)
@@ -5307,7 +5559,7 @@
 						(type background)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -5325,7 +5577,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -5346,7 +5598,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:FNR4030S2R2MT"
+		(symbol "!easyeda2kicad:FNR4030S2R2MT"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5438,6 +5690,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C167869"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Power Inductors"
 				(at 0 0 0)
 				(show_name no)
@@ -5498,7 +5761,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 1.27)
 					(name "1"
@@ -5516,7 +5779,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 1.27)
 					(name "2"
@@ -5537,7 +5800,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:T2N7002AK,LM"
+		(symbol "!easyeda2kicad:T2N7002AK,LM"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5620,6 +5883,17 @@
 			)
 			(property "LCSC Part" "C516175"
 				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C516175"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -5879,7 +6153,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -6.35 1.27 0)
 					(length 2.54)
 					(name "G"
@@ -5897,7 +6171,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 3.81 -6.35 90)
 					(length 2.54)
 					(name "S"
@@ -5915,7 +6189,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 3.81 6.35 270)
 					(length 2.54)
 					(name "D"
@@ -5936,14 +6210,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TLV75525PDRVR"
+		(symbol "!easyeda2kicad:TLV75525PDRVR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U207"
-				(at 0 11.43 0)
+			(property "Reference" "U"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5953,7 +6227,7 @@
 				)
 			)
 			(property "Value" "TLV75525PDRVR"
-				(at 0 8.89 0)
+				(at 0 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -6028,6 +6302,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C544744"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Linear Voltage Regulators (LDO)"
 				(at 0 0 0)
 				(show_name no)
@@ -6062,7 +6347,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at 8.89 0 180)
 					(length 2.54)
 					(name "OUT"
@@ -6080,7 +6365,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -1.27 -8.89 90)
 					(length 2.54)
 					(name "GND"
@@ -6098,7 +6383,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -8.89 2.54 0)
 					(length 2.54)
 					(name "EN"
@@ -6116,7 +6401,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -8.89 -2.54 0)
 					(length 2.54)
 					(name "IN"
@@ -6134,7 +6419,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 1.27 -8.89 90)
 					(length 2.54)
 					(name "Pad"
@@ -6195,23 +6480,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TPS51200DRCR"
+		(symbol "!easyeda2kicad:TPS51200DRCR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U206"
-				(at 0 13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TPS51200DRCR"
+			(property "Reference" "U"
 				(at 0 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6221,8 +6496,18 @@
 					)
 				)
 			)
+			(property "Value" "TPS51200DRCR"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Footprint" "easyeda2kicad:WSON-10_L3.0-W3.0-P0.50-BL-EP"
-				(at 0.508 -33.274 0)
+				(at 0 -13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6233,7 +6518,7 @@
 				)
 			)
 			(property "Datasheet" "https://lcsc.com/product-detail/PMIC-AC-DC-Converters_TI_TPS51200DRCR_TPS51200DRCR_C34771.html"
-				(at 0.508 -35.814 0)
+				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6255,7 +6540,7 @@
 				)
 			)
 			(property "Manufacturer" "TI(德州仪器)"
-				(at 0.508 -38.354 0)
+				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6266,7 +6551,7 @@
 				)
 			)
 			(property "MPN" "TPS51200DRCR"
-				(at 0.508 -40.894 0)
+				(at 0 -21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6277,7 +6562,18 @@
 				)
 			)
 			(property "LCSC Part" "C34771"
-				(at 0.508 -43.434 0)
+				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C34771"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -6310,7 +6606,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -10.16 5.08 0)
 					(length 2.54)
 					(name "REFIN"
@@ -6328,7 +6624,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -10.16 -7.62 0)
 					(length 2.54)
 					(name "VLDOIN"
@@ -6346,7 +6642,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at 10.16 -5.08 180)
 					(length 2.54)
 					(name "VO"
@@ -6364,7 +6660,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at -1.27 -20.32 90)
 					(length 2.54)
 					(name "PGND"
@@ -6382,7 +6678,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 10.16 -2.54 180)
 					(length 2.54)
 					(name "VOSNS"
@@ -6400,7 +6696,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at 10.16 -10.16 180)
 					(length 2.54)
 					(name "REFOUT"
@@ -6418,7 +6714,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -10.16 15.24 0)
 					(length 2.54)
 					(name "EN"
@@ -6436,7 +6732,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 1.27 -20.32 90)
 					(length 2.54)
 					(name "GND"
@@ -6454,7 +6750,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin open_collector line
 					(at 10.16 6.35 180)
 					(length 2.54)
 					(name "PGOOD"
@@ -6472,7 +6768,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_in line
 					(at 10.16 13.97 180)
 					(length 2.54)
 					(name "VIN"
@@ -6492,7 +6788,7 @@
 				)
 			)
 			(symbol "TPS51200DRCR_1_1"
-				(pin output line
+				(pin power_in line
 					(at 5.08 -20.32 90)
 					(length 2.54)
 					(name "EPAD"
@@ -6513,7 +6809,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:WR04X4533FTL"
+		(symbol "!easyeda2kicad:WR04X4533FTL"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -6605,6 +6901,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C170322"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Resistors"
 				(at 0 0 0)
 				(show_name no)
@@ -6628,7 +6935,7 @@
 						(type background)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
@@ -6646,7 +6953,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
@@ -7167,6 +7474,58 @@
 		)
 		(uuid "0a404d38-e046-4d5f-8945-444de6cb5cfe")
 	)
+	(text "Datasheet: SY8003ADFC (C178236)"
+		(exclude_from_sim no)
+		(at 52.55 184.65 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.lcsc.com/datasheet/C178236.pdf")
+		)
+		(uuid "747a2a36-42c2-531d-95b3-3772022c7954")
+	)
+	(text "Datasheet: LS1205EVD33 page"
+		(exclude_from_sim no)
+		(at 15.45 183.03 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.littelfuse.com/products/fuses-overcurrent-protection/efuse/ls1205exd33/ls1205evd33")
+		)
+		(uuid "9fb9bc38-935d-5ff1-8ece-a6db785b5379")
+	)
+	(text "Datasheet: TPS51200"
+		(exclude_from_sim no)
+		(at 89.75 189.09 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.ti.com/lit/ds/symlink/tps51200.pdf")
+		)
+		(uuid "a8711373-0d8a-5dab-9d53-6bed01f607bc")
+	)
+	(text "Datasheet: TLV755P"
+		(exclude_from_sim no)
+		(at 137.35 181.41 0)
+		(effects
+			(font
+				(size 1 1)
+				(color 0 0 194 1)
+			)
+			(justify left top)
+			(href "https://www.ti.com/lit/ds/symlink/tlv755p.pdf")
+		)
+		(uuid "ab06948a-c923-5b4f-ac1b-4cde32ff4cb7")
+	)
 	(text_box "V(Out)=0.6*(1+Rhi/Rlo)=0.6*(1+453/100)=3.318V\n"
 		(exclude_from_sim no)
 		(at 119.38 121.7817 0)
@@ -7307,6 +7666,46 @@
 		)
 		(uuid "5e93e3cf-6b20-4dd6-bec1-f55a00930a0f")
 	)
+	(text_box "LS1205EVD33 eFuse\n1-3 IN, 8-10 OUT, pad GND\n4 VCP: high = 5V mode,\n  output clamps at 5.7V typ\n5 ILIM: limit = 10.5 / R(k)\n  4.7k = 2.2A typ\n6 SS: 100nF = 25ms ramp\n7 EN: on above 1.29V\nVIN 2.7 to 18V"
+		(exclude_from_sim no)
+		(at 14.5 167.3 0)
+		(size 36.3 18.3)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "6d487074-14ce-5641-a71c-d1ea9316404d")
+	)
+	(text_box "SY8003ADFC buck (x4)\n1 FB: 0.6V reference\n2 PG: open drain, low if\n  output is under 90%\n3 IN: 2.7 to 5.5V, 6.0V abs max\n4 PGND + pad, 8 SGND\n5 NC\n6 LX: to inductor\n7 EN: on above 1.5V, never float\n3A max, 1MHz, 1.2ms soft start"
+		(exclude_from_sim no)
+		(at 51.6 167.3 0)
+		(size 36.4 19.92)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "79f4de9b-9cc2-5fe5-ba15-87c6412484fc")
+	)
 	(text_box "RC: 1/(2*pi*r*c)\ntau: 1.2ms"
 		(exclude_from_sim no)
 		(at 190.5 78.74 0)
@@ -7367,6 +7766,26 @@
 		)
 		(uuid "b1b991db-7c43-4f04-a4fa-6302e081cc03")
 	)
+	(text_box "TLV75525 2.5V LDO\n1 OUT, 3 GND, 4 EN, 6 IN\n2 and 5 NC, pad to GND\nVIN 1.45 to 5.5V, 500mA max\nDropout at 500mA: 0.3V max\n  (+3V3 leaves 0.8V)\nEN on above 1V\n1uF or more on IN and on OUT"
+		(exclude_from_sim no)
+		(at 136.4 167.3 0)
+		(size 39.8 16.68)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "c60d6794-0be3-552f-b080-7b8fb235c565")
+	)
 	(text_box "2V5 Reg"
 		(exclude_from_sim no)
 		(at 217.17 80.01 0)
@@ -7406,6 +7825,26 @@
 			(justify left top)
 		)
 		(uuid "e4f1a7b2-473a-4573-9237-780f495c3ef0")
+	)
+	(text_box "TPS51200 DDR termination\n1 REFIN 0.5 to 1.8V, 6 REFOUT = DDR_VREF\n2 VLDOIN 1.1 to 3.5V, 10 VIN 2.375 to 3.5V\n3 VO = +0V675, 5 VOSNS at the VO caps\n7 EN on above 1.7V, 9 PGOOD open drain\nVO needs 20uF or more, REFOUT 0.1uF\nNever join DDR_VREF and +0V675"
+		(exclude_from_sim no)
+		(at 88.8 176.6 0)
+		(size 46.8 15.06)
+		(margins 0.95 0.95 0.95 0.95)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "e7d22ce1-c2d3-50c5-9014-a42c80c9f5e1")
 	)
 	(text_box "V(Out)=0.6*(1+Rhi/Rlo)=0.6*(1+200/100)=1.8\n"
 		(exclude_from_sim no)
@@ -8250,16 +8689,6 @@
 			(type default)
 		)
 		(uuid "00b90cf8-d018-4fd3-a6d4-6e45316b0ec6")
-	)
-	(wire
-		(pts
-			(xy 99.06 135.89) (xy 102.87 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "01204ddd-8fd8-4fa7-a471-2854ca1a1bad")
 	)
 	(wire
 		(pts
@@ -10893,16 +11322,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 109.22) (xy 91.44 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dab5d60f-351f-4263-8cfa-2c06c8f2f4e3")
-	)
-	(wire
-		(pts
 			(xy 163.83 53.34) (xy 163.83 39.37)
 		)
 		(stroke
@@ -11537,39 +11956,17 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
+	(global_label "PG_3V3"
+		(shape input)
 		(at 199.39 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0523e8ea-b9c8-4f20-93b5-ec93aafe94c1")
-		(property "Reference" "#PWR0224"
-			(at 199.39 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Value" "PG_3V3"
-			(at 199.644 137.922 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
+		(uuid "350f2da0-6548-50ac-a02c-97d76d025666")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 199.39 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -11578,45 +11975,12 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 199.39 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "125f9b9c-335c-4090-a886-16d39e975aea")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0224")
-					(unit 1)
-				)
+				(justify left)
 			)
 		)
 	)
 	(symbol
-		(lib_name "SY8003ADFC_2")
-		(lib_id "easyeda2kicad:SY8003ADFC")
+		(lib_id "!easyeda2kicad:SY8003ADFC")
 		(at 142.24 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -12172,7 +12536,7 @@
 		)
 	)
 	(symbol
-		(lib_id "!RT_C_0402:C_22uF_0402_6.3V_X5R")
+		(lib_id "!RT_C_1206:C_22uF_1206_25V_X5R")
 		(at 182.88 146.05 0)
 		(unit 1)
 		(body_style 1)
@@ -12204,7 +12568,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12215,7 +12579,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893671513473024"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178554275246080"
 			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12226,7 +12590,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+		(property "Description" "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12237,7 +12601,7 @@
 				)
 			)
 		)
-		(property "Spec" "0402 6.3V X5R"
+		(property "Spec" "1206 25V X5R"
 			(at 176.784 148.844 0)
 			(hide yes)
 			(show_name no)
@@ -12249,7 +12613,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C415703"
+		(property "LCSC" "C12891"
 			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12260,7 +12624,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R60J226ME11D"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12271,7 +12635,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12282,7 +12646,7 @@
 				)
 			)
 		)
-		(property "JLC_Class" "Extended"
+		(property "JLC_Class" "Basic"
 			(at 182.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -12659,19 +13023,18 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 224.79 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "115feed9-3d65-48e9-b7d8-115851492ab1")
-		(property "Reference" "#PWR0227"
-			(at 224.79 148.59 0)
+	(global_label "PG_3V3"
+		(shape input)
+		(at 224.79 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5b1258b2-99c4-5a72-ba78-ccf8201a8137")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 224.79 144.78 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12679,65 +13042,12 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "PG_3V3"
-			(at 225.298 141.224 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 224.79 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 224.79 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38876b2c-4e19-4277-a7ea-6c40383a4d4a")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0227")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
 	(symbol
-		(lib_id "!RT_C_0402:C_22uF_0402_6.3V_X5R")
+		(lib_id "!RT_C_1206:C_22uF_1206_25V_X5R")
 		(at 173.99 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -12769,7 +13079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 173.99 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12780,7 +13090,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893671513473024"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178554275246080"
 			(at 173.99 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12791,7 +13101,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+		(property "Description" "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 173.99 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12802,7 +13112,7 @@
 				)
 			)
 		)
-		(property "Spec" "0402 6.3V X5R"
+		(property "Spec" "1206 25V X5R"
 			(at 170.688 160.274 0)
 			(hide yes)
 			(show_name no)
@@ -12814,7 +13124,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C415703"
+		(property "LCSC" "C12891"
 			(at 173.99 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12825,7 +13135,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R60J226ME11D"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 173.99 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12836,7 +13146,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 173.99 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -12847,7 +13157,7 @@
 				)
 			)
 		)
-		(property "JLC_Class" "Extended"
+		(property "JLC_Class" "Basic"
 			(at 173.99 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13011,7 +13321,7 @@
 		)
 	)
 	(symbol
-		(lib_id "!RT_C_0402:C_22uF_0402_6.3V_X5R")
+		(lib_id "!RT_C_1206:C_22uF_1206_25V_X5R")
 		(at 19.05 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -13044,7 +13354,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 19.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13055,7 +13365,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893671513473024"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178554275246080"
 			(at 19.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13066,7 +13376,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+		(property "Description" "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 19.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13077,7 +13387,7 @@
 				)
 			)
 		)
-		(property "Spec" "0402 6.3V X5R"
+		(property "Spec" "1206 25V X5R"
 			(at 22.86 154.9399 0)
 			(hide yes)
 			(show_name no)
@@ -13089,7 +13399,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C415703"
+		(property "LCSC" "C12891"
 			(at 19.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13100,7 +13410,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R60J226ME11D"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 19.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13111,7 +13421,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 19.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13122,7 +13432,7 @@
 				)
 			)
 		)
-		(property "JLC_Class" "Extended"
+		(property "JLC_Class" "Basic"
 			(at 19.05 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13148,19 +13458,18 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 118.11 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16b5ee8b-00d2-47cc-a64e-2d70c03c6601")
-		(property "Reference" "#PWR0216"
-			(at 118.11 92.71 0)
+	(global_label "PG_1V"
+		(shape input)
+		(at 118.11 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "56a6c2b1-4554-5064-9e7c-6017c4a44975")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 118.11 88.9 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13168,60 +13477,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "PG_1V"
-			(at 119.126 84.836 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 118.11 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 118.11 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f60faa8c-f7b5-4311-b8e8-565e045a5479")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0216")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
@@ -14069,8 +14325,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SY8003ADFC_2")
-		(lib_id "easyeda2kicad:SY8003ADFC")
+		(lib_id "!easyeda2kicad:SY8003ADFC")
 		(at 45.72 143.51 0)
 		(unit 1)
 		(body_style 1)
@@ -14352,39 +14607,17 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
+	(global_label "PG_1V8"
+		(shape input)
 		(at 199.39 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2b660d8c-1802-4864-b27e-2caee9023b0c")
-		(property "Reference" "#PWR0223"
-			(at 199.39 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Value" "PG_1V8"
-			(at 199.644 90.678 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
+		(uuid "3c03efb7-3e9e-5d39-a6e9-bfea5c49e6e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 199.39 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14393,39 +14626,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 199.39 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 199.39 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b39cf7b-8c25-434d-b06f-d7b31908be6a")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0223")
-					(unit 1)
-				)
+				(justify left)
 			)
 		)
 	)
@@ -14508,7 +14709,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:0402WGF1243TCE")
+		(lib_id "!easyeda2kicad:0402WGF1243TCE")
 		(at 68.58 144.78 90)
 		(unit 1)
 		(body_style 1)
@@ -14711,7 +14912,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FNR4030S2R2MT")
+		(lib_id "!easyeda2kicad:FNR4030S2R2MT")
 		(at 160.02 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -14971,7 +15172,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:T2N7002AK,LM")
+		(lib_id "!easyeda2kicad:T2N7002AK,LM")
 		(at 240.03 147.32 0)
 		(unit 1)
 		(body_style 1)
@@ -15938,8 +16139,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SY8003ADFC_1")
-		(lib_id "easyeda2kicad:SY8003ADFC")
+		(lib_id "!easyeda2kicad:SY8003ADFC")
 		(at 45.72 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -16218,7 +16418,7 @@
 		)
 	)
 	(symbol
-		(lib_id "!RT_C_0402:C_22uF_0402_6.3V_X5R")
+		(lib_id "!RT_C_1206:C_22uF_1206_25V_X5R")
 		(at 115.57 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -16251,7 +16451,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 115.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16262,7 +16462,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893671513473024"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178554275246080"
 			(at 115.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16273,7 +16473,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+		(property "Description" "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 115.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16284,7 +16484,7 @@
 				)
 			)
 		)
-		(property "Spec" "0402 6.3V X5R"
+		(property "Spec" "1206 25V X5R"
 			(at 119.38 154.9399 0)
 			(hide yes)
 			(show_name no)
@@ -16296,7 +16496,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C415703"
+		(property "LCSC" "C12891"
 			(at 115.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16307,7 +16507,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R60J226ME11D"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 115.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16318,7 +16518,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 115.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16329,7 +16529,7 @@
 				)
 			)
 		)
-		(property "JLC_Class" "Extended"
+		(property "JLC_Class" "Basic"
 			(at 115.57 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -16906,7 +17106,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPS51200DRCR")
+		(lib_id "!easyeda2kicad:TPS51200DRCR")
 		(at 245.11 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -17332,7 +17532,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FNR4030S2R2MT")
+		(lib_id "!easyeda2kicad:FNR4030S2R2MT")
 		(at 63.5 95.25 0)
 		(unit 1)
 		(body_style 1)
@@ -17454,39 +17654,17 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
+	(global_label "PG_1V"
+		(shape input)
 		(at 101.6 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5e253980-3e38-40e2-8a30-b5132bd7de49")
-		(property "Reference" "#PWR0212"
-			(at 101.6 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Value" "PG_1V"
-			(at 102.87 90.932 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
+		(uuid "d1d20ba8-93d5-552e-882f-112f9bc74923")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 101.6 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -17495,44 +17673,12 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 101.6 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5e0bb3e-38bc-45cf-bba9-c6c735c47dee")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0212")
-					(unit 1)
-				)
+				(justify left)
 			)
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FNR4030S2R2MT")
+		(lib_id "!easyeda2kicad:FNR4030S2R2MT")
 		(at 160.02 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -18452,7 +18598,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
+		(lib_id "!easyeda2kicad:USB_C_Receptacle_USB2.0_16P")
 		(at 40.64 35.56 0)
 		(unit 1)
 		(body_style 1)
@@ -18599,7 +18745,7 @@
 		)
 	)
 	(symbol
-		(lib_id "!RT_C_0402:C_22uF_0402_6.3V_X5R")
+		(lib_id "!RT_C_1206:C_22uF_1206_25V_X5R")
 		(at 19.05 105.41 0)
 		(unit 1)
 		(body_style 1)
@@ -18632,7 +18778,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 19.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18643,7 +18789,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893671513473024"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178554275246080"
 			(at 19.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18654,7 +18800,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+		(property "Description" "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 19.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18665,7 +18811,7 @@
 				)
 			)
 		)
-		(property "Spec" "0402 6.3V X5R"
+		(property "Spec" "1206 25V X5R"
 			(at 22.86 107.9499 0)
 			(hide yes)
 			(show_name no)
@@ -18677,7 +18823,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C415703"
+		(property "LCSC" "C12891"
 			(at 19.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18688,7 +18834,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R60J226ME11D"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 19.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18699,7 +18845,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 19.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18710,7 +18856,7 @@
 				)
 			)
 		)
-		(property "JLC_Class" "Extended"
+		(property "JLC_Class" "Basic"
 			(at 19.05 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20419,7 +20565,7 @@
 		)
 	)
 	(symbol
-		(lib_id "!RT_C_0402:C_22uF_0402_6.3V_X5R")
+		(lib_id "!RT_C_1206:C_22uF_1206_25V_X5R")
 		(at 115.57 105.41 0)
 		(unit 1)
 		(body_style 1)
@@ -20452,7 +20598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20463,7 +20609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588893671513473024"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178554275246080"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20474,7 +20620,7 @@
 				)
 			)
 		)
-		(property "Description" "22uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+		(property "Description" "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20485,7 +20631,7 @@
 				)
 			)
 		)
-		(property "Spec" "0402 6.3V X5R"
+		(property "Spec" "1206 25V X5R"
 			(at 119.38 107.9499 0)
 			(hide yes)
 			(show_name no)
@@ -20497,7 +20643,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C415703"
+		(property "LCSC" "C12891"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20508,7 +20654,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R60J226ME11D"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20519,7 +20665,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -20530,7 +20676,7 @@
 				)
 			)
 		)
-		(property "JLC_Class" "Extended"
+		(property "JLC_Class" "Basic"
 			(at 115.57 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -22327,19 +22473,18 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 278.13 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c344bdac-4fbe-4cd7-a1a3-fe45e9f1d729")
-		(property "Reference" "#PWR0239"
-			(at 278.13 36.83 0)
+	(global_label "PG_0V675"
+		(shape input)
+		(at 278.13 33.02 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3b6b3a6a-8ef7-53b2-8519-48c2d48860f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 278.13 33.02 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22347,65 +22492,12 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "PG_0V675"
-			(at 277.368 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 278.13 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 278.13 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 278.13 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c38ae2a-b845-4f90-a16e-ecc6a6231d22")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0239")
-					(unit 1)
-				)
+				(justify left)
 			)
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TLV75525PDRVR")
+		(lib_id "!easyeda2kicad:TLV75525PDRVR")
 		(at 246.38 93.98 0)
 		(unit 1)
 		(body_style 1)
@@ -22758,19 +22850,18 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 22.86 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d32b28b5-1ac7-4282-8d05-5ca2112e7069")
-		(property "Reference" "#PWR0204"
-			(at 22.86 139.7 0)
+	(global_label "PG_1V8"
+		(shape input)
+		(at 22.86 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c056f23a-ee64-5168-8bee-976420ae2a41")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.86 135.89 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22778,60 +22869,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "PG_1V8"
-			(at 24.13 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 22.86 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 22.86 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 22.86 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "43a0c604-ef8c-40f9-a8e4-cf285507c4bf")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0204")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
@@ -23464,8 +23502,7 @@
 		)
 	)
 	(symbol
-		(lib_name "SY8003ADFC_2")
-		(lib_id "easyeda2kicad:SY8003ADFC")
+		(lib_id "!easyeda2kicad:SY8003ADFC")
 		(at 142.24 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -23808,6 +23845,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C6653278"
+			(at 110.49 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "879a955f-5a2e-41d2-ad79-d7ba7625957b")
 		)
@@ -23851,7 +23899,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:FNR4030S2R2MT")
+		(lib_id "!easyeda2kicad:FNR4030S2R2MT")
 		(at 63.5 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -24107,19 +24155,18 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 102.87 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dd2e5968-4570-4d56-b26e-349616f9663f")
-		(property "Reference" "#PWR0213"
-			(at 102.87 139.7 0)
+	(global_label "PG_1V35"
+		(shape input)
+		(at 99.06 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "366d18f6-a511-5ac5-93b7-8bef1ccb286a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.06 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24127,60 +24174,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "PG_1V35"
-			(at 105.156 131.826 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 102.87 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 102.87 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "31050a7d-6d6f-4897-8dfa-7e9f18d34f54")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0213")
-					(unit 1)
-				)
+				(justify left)
 			)
 		)
 	)
@@ -24455,7 +24449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "!RT_C_0402:C_10uF_0402_6.3V_X5R")
+		(lib_id "!RT_C_0805:C_10uF_0805_25V_X5R")
 		(at 87.63 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -24487,7 +24481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 87.63 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24498,7 +24492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707190011494400"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424"
 			(at 87.63 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24509,7 +24503,7 @@
 				)
 			)
 		)
-		(property "Description" "10uF 6.3V X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
+		(property "Description" "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT"
 			(at 87.63 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24520,7 +24514,7 @@
 				)
 			)
 		)
-		(property "Spec" "0402 6.3V X5R"
+		(property "Spec" "0805 25V X5R"
 			(at 83.312 50.546 0)
 			(hide yes)
 			(show_name no)
@@ -24532,7 +24526,7 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C15525"
+		(property "LCSC" "C15850"
 			(at 87.63 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24543,7 +24537,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A106MQ5NUNC"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 87.63 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24668,19 +24662,18 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 119.38 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f0bb492b-f648-4266-8ea4-0600255bcf43")
-		(property "Reference" "#PWR0217"
-			(at 119.38 139.7 0)
+	(global_label "PG_1V35"
+		(shape input)
+		(at 119.38 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f778c7b9-42db-5e03-923f-957329e35d7b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.38 135.89 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24688,60 +24681,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "Value" "PG_1V35"
-			(at 121.666 131.826 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 119.38 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "99abfed9-494a-4264-95d0-6cd27f3892de")
-		)
-		(instances
-			(project "AdvancedDigitalHardwareDesign"
-				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
-					(reference "#PWR0217")
-					(unit 1)
-				)
+				(justify right)
 			)
 		)
 	)
@@ -25021,7 +24961,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:WR04X4533FTL")
+		(lib_id "!easyeda2kicad:WR04X4533FTL")
 		(at 165.1 144.78 90)
 		(unit 1)
 		(body_style 1)
@@ -25848,7 +25788,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:0402WGF2003TCE")
+		(lib_id "!easyeda2kicad:0402WGF2003TCE")
 		(at 165.1 97.79 90)
 		(unit 1)
 		(body_style 1)
@@ -26124,6 +26064,551 @@
 			(project "AdvancedDigitalHardwareDesign"
 				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
 					(reference "#PWR0205")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 19.05 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85653a45-a5cc-5937-978b-e62aef8cc267")
+		(property "Reference" "#FLG0201"
+			(at 19.05 45.085 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 19.05 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 19.05 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 19.05 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 19.05 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b02d5202-655e-5888-912e-9c5739a65a83")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
+					(reference "#FLG0201")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 78.74 64.77 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e26df436-2917-58af-bc41-6d1cce8ad0a3")
+		(property "Reference" "#FLG0202"
+			(at 78.74 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 78.74 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 78.74 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 78.74 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "babb8c60-a318-5d7f-822d-98dcbe2e6bc3")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
+					(reference "#FLG0202")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 55.88 19.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec3e20fc-5977-51a6-b33c-5d612db1ad1c")
+		(property "Reference" "#FLG0203"
+			(at 55.88 17.145 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 55.88 15.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 55.88 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3036ef29-5dae-5579-ac30-85197362a6b8")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
+					(reference "#FLG0203")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 77.47 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68710e08-a3a7-5d0d-b29f-544c561dcd0e")
+		(property "Reference" "#FLG0204"
+			(at 77.47 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 77.47 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 77.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 77.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d8cbc00-a433-5b97-9fa6-079766ea4c76")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
+					(reference "#FLG0204")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 77.47 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7e9dcff-c32e-5335-94af-7b61b958cb6c")
+		(property "Reference" "#FLG0205"
+			(at 77.47 140.335 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 77.47 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 77.47 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 77.47 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "edbaff23-7a95-5cec-963a-cdcfb8c0d758")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
+					(reference "#FLG0205")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 173.99 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "66f94e66-182f-56a4-8a39-64607dbddc58")
+		(property "Reference" "#FLG0206"
+			(at 173.99 93.345 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 173.99 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 173.99 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 173.99 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0521dd8-a047-502e-92ad-7870dddb9614")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
+					(reference "#FLG0206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 173.99 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d222508-90f3-522c-b59f-a628358b135b")
+		(property "Reference" "#FLG0207"
+			(at 173.99 140.335 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 173.99 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 173.99 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 173.99 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b0cf593-3f85-5630-9ac0-716ef277ddad")
+		)
+		(instances
+			(project "AdvancedDigitalHardwareDesign"
+				(path "/6baac7c5-dbae-4366-9fc6-9f17ceb6f2ca/d9b7b437-9a4f-4ef7-a31e-936947b83672"
+					(reference "#FLG0207")
 					(unit 1)
 				)
 			)
