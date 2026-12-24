@@ -74,6 +74,7 @@ PG nodes: 12k up to 5V, 100nF + 100k down, 10k into next EN. TPS51200 (C34771): 
 REFOUT = DDR_VREF, VO = +0V675 (VTT), PGOOD own net with 100k pull-up, EN on 3V3. TLV75525 (C544744): IN 3V3, EN 3V3.
 DDR_VREF (quiet reference) and +0V675 (VTT power) are separate nets, never connect them.
 
+VCP pin (U203 pin 4): R214 100k to VCC sets the 5.7V clamp; C238 100nF (C307331) to GND added by Ryan 12/22, as the LS1205 datasheet p.6 recommends.
 Input capacitor C210 (10uF on VCC, the raw USB-C 5V) changed 12/22 to 10uF 25V X5R 0805, !RT_C_0805:C_10uF_0805_25V_X5R (C15850, CL21A106KAYNNNE). The old 0402 was rated 6.3V, below the 9.2V clamp of the SMAJ5.0A.
 Buck capacitors changed 12/22: C201, C202, C214, C215 (SY8003A inputs on +5V) and C221, C224 (+3V3 output) are 22uF 25V X5R 1206, !RT_C_1206:C_22uF_1206_25V_X5R (C12891, CL31A226KAHNNNE), about 13.6uF left at 5V. Do not go back to 22uF 0402 here: only about 4uF left at 5V, SY8003A wants at least 10uF.
 
@@ -215,3 +216,4 @@ Design guide doc (claude.ai artifact): a890e836-dffe-43ef-ba9e-53f4efdd4a69 (tab
 Reference PDF: ZettBrett Reloaded Rev B schematic.
 - 12/22 21:18 UTC: Ryan approved, Claude edited power_input: C210 to C15850 (0805 25V) and U203 LCSC field C6653278. netcheck: all nets identical before/after. Backup power_input.kicad_sch.bak-20261222-c210. All parts checked for LCSC number, footprint and stock the same day.
 - 12/22: Ryan approved, Claude changed U402 on uart_jtag to C1521564 (FT2232HL-TRAY). netcheck: nets identical. Backup uart_jtag.kicad_sch.bak-20261222-ftdi.
+- 12/23 01:36 UTC: Ryan added C238 (100nF, C307331) from U203 VCP to GND. Checked by the independent review thread with kicad-cli 10.0.9 and Ryan's own library tables: ERC 0 errors, 0 warnings; now 480 parts, 476 nets; no other connection or part changed. Same thread's full pass on commit 7e060cd found no wiring errors.
