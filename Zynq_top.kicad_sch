@@ -5,8 +5,108 @@
 	(uuid "23f66c46-0924-4f1f-9611-7c697e330fed")
 	(paper "A4")
 	(lib_symbols)
+	(text_box "35"
+		(exclude_from_sim no)
+		(at 67.31 151.13 0)
+		(size 50.8 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "06109c8b-ed41-4c9e-9a58-135fc98cdabc")
+	)
+	(text_box "33"
+		(exclude_from_sim no)
+		(at 67.31 82.55 0)
+		(size 50.8 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2eb653b5-fec4-439c-8646-83baf8fb411a")
+	)
+	(text_box "31"
+		(exclude_from_sim no)
+		(at 67.31 20.32 0)
+		(size 50.8 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "583bbfdd-830d-4ea9-b29b-60b047703c13")
+	)
+	(text_box "32"
+		(exclude_from_sim no)
+		(at 67.31 50.8 0)
+		(size 50.8 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c48cc311-989e-405c-8ea8-41c10fef4529")
+	)
+	(text_box "34"
+		(exclude_from_sim no)
+		(at 67.31 115.57 0)
+		(size 50.8 27.94)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e6e33d4d-631f-4b46-99a0-b48d8e966e07")
+	)
 	(sheet
-		(at 118.11 60.96)
+		(at 74.93 57.15)
 		(size 36.83 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +122,7 @@
 		)
 		(uuid "7288dd14-eed3-45eb-9f52-12b2b05ebdc2")
 		(property "Sheetname" "Zynq_config"
-			(at 118.11 60.2484 0)
+			(at 74.93 56.4384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +133,7 @@
 			)
 		)
 		(property "Sheetfile" "zynq_config.kicad_sch"
-			(at 118.11 80.5946 0)
+			(at 74.93 76.7846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -52,7 +152,7 @@
 		)
 	)
 	(sheet
-		(at 176.53 74.93)
+		(at 74.93 119.38)
 		(size 36.83 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -68,7 +168,7 @@
 		)
 		(uuid "8a158c1a-738b-4ed4-8633-5f0450a97ca0")
 		(property "Sheetname" "Zynq_DDR3"
-			(at 176.53 74.2184 0)
+			(at 74.93 118.6684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -79,7 +179,7 @@
 			)
 		)
 		(property "Sheetfile" "zynq_ddr3.kicad_sch"
-			(at 176.53 94.5646 0)
+			(at 74.93 139.0146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98,7 +198,7 @@
 		)
 	)
 	(sheet
-		(at 69.85 60.96)
+		(at 74.93 25.4)
 		(size 39.37 19.05)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -114,7 +214,7 @@
 		)
 		(uuid "a946e6a7-7227-45d9-8730-b71ce6dd0c82")
 		(property "Sheetname" "Zynq_power_decoupling"
-			(at 69.85 60.2484 0)
+			(at 74.93 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -125,7 +225,7 @@
 			)
 		)
 		(property "Sheetfile" "zynq_power_decoupling.kicad_sch"
-			(at 69.85 80.5946 0)
+			(at 74.93 45.0346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -144,7 +244,7 @@
 		)
 	)
 	(sheet
-		(at 69.85 91.44)
+		(at 74.93 87.63)
 		(size 38.1 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -160,7 +260,7 @@
 		)
 		(uuid "ef48782c-6682-42ea-95d2-913f5b3aea61")
 		(property "Sheetname" "Zynq_PS_MIO"
-			(at 69.85 90.7284 0)
+			(at 74.93 86.9184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -171,7 +271,7 @@
 			)
 		)
 		(property "Sheetfile" "zynq_ps_mio.kicad_sch"
-			(at 69.85 112.3446 0)
+			(at 74.93 108.5346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -190,7 +290,7 @@
 		)
 	)
 	(sheet
-		(at 119.38 91.44)
+		(at 74.93 154.94)
 		(size 36.83 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -206,7 +306,7 @@
 		)
 		(uuid "f38e3caf-5eb0-4d28-a5a4-080f141abeb7")
 		(property "Sheetname" "Zynq_PL"
-			(at 119.38 90.7284 0)
+			(at 74.93 154.2284 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -217,7 +317,7 @@
 			)
 		)
 		(property "Sheetfile" "zynq_pl.kicad_sch"
-			(at 119.38 112.3446 0)
+			(at 74.93 175.8446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
