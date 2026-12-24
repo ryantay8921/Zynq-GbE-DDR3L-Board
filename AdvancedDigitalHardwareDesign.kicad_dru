@@ -1,0 +1,29 @@
+(version 1)
+
+(rule "50 ohm outside"
+  (layer outer)
+  (condition "A.hasNetclass('HighSpeed')")
+  (constraint track_width (min 0.1mm) (opt 0.15mm)))
+
+(rule "50 ohm inside"
+  (layer inner)
+  (condition "A.hasNetclass('HighSpeed')")
+  (constraint track_width (min 0.1mm) (opt 0.12mm)))
+
+(rule "100 ohm pairs outside"
+  (layer outer)
+  (condition "A.hasNetclass('HighSpeed') && A.inDiffPair('*')")
+  (constraint track_width (min 0.1mm) (opt 0.12mm))
+  (constraint diff_pair_gap (min 0.1mm) (opt 0.2mm)))
+
+(rule "100 ohm pairs inside"
+  (layer inner)
+  (condition "A.hasNetclass('HighSpeed') && A.inDiffPair('*')")
+  (constraint track_width (min 0.1mm) (opt 0.1mm))
+  (constraint diff_pair_gap (min 0.1mm) (opt 0.2mm)))
+
+(rule "90 ohm USB"
+  (layer outer)
+  (condition "A.NetName == 'D_P' || A.NetName == 'D_N'")
+  (constraint track_width (min 0.1mm) (opt 0.15mm))
+  (constraint diff_pair_gap (min 0.1mm) (opt 0.2mm)))
